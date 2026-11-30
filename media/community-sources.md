@@ -3102,3 +3102,97 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-11-30 update — news watcher pass
+
+**One genuinely new, dated, non-duplicate development** since the frontier of recorded/open-PR coverage.
+The open watcher PRs (**#124–#136**) carry the story through **~Nov 25, 2026** (PR #136 — BAM's anti-SLAPP
+response-deadline extension). This pass found a single new item that no prior pass or open PR captures:
+**a third store — "Madventures" in Manteca, CA — reportedly joining Schneider's "Reckless Bricks"
+anti-franchise brand on ~Nov 27, 2026**, added to [`../timeline.md`](../timeline.md) as **Reported ⚠**. It
+is an **announcement, not a confirmed opening**, and rests on self-published + partisan-community sourcing
+only.
+
+**Access note.** thebammap.com and the Apple Maps listing were fetched directly this pass; **YouTube
+direct fetch was egress-blocked** (302 → a bot-check page), so YouTube items rest on WebSearch snippets;
+**Reddit (r/RecklessBen) was unreachable** (WebFetch "unable to fetch"; curl to reddit.com/old.reddit.com
+returned a proxy **403**; the `.json` endpoints empty/blocked) — leads were gathered via WebSearch. No
+court docket was opened directly.
+
+### The one new development — a third "Reckless Bricks" store announced in Manteca, CA
+
+| Item | URL | Note |
+|---|---|---|
+| **The BAM Map — "BAM sued a Manteca LEGO store's owners in 2024 … the store says Reckless Ben 'takes over' on November 27"** | https://www.thebammap.com/updates/20261126/6 | **Partisan community tracker (defense-aligned) — the primary relay for this item.** Dated **Nov 26, 2026**. Reports that **Madventures** (Manteca, CA; a former Bricks & Minifigs franchise, opened as B&M **Nov 3, 2018**) posted on its **own TikTok (Nov 22–23, 2026)** that **Reckless Ben** would be there **Fri., Nov 27** as Reckless Bricks **"takes over,"** calling it the brand's **"third store."** Also recounts BAM's 2024 suit against the owners (*BAM Franchising, Inc. v. Madventures, Inc.*, Utah 4th District **No. 240400022**, filed ~Jan 4, 2024; **dismissed ~Aug 26, 2024 without prejudice** under UCJA R. 4-103 — no default judgment entered in time; "no court ruled on any claim"). ⚠ **Single-origin, partisan, self-interested** (BAM has active litigation against this site) — a **lead, not authority**. The 2024 case no./dismissal are the tracker's reading of primary records, **not** independently corroborated (not on CourtListener, which carries only the 2026 federal case). **Cross-check Utah XChange.** |
+| **Apple Maps / Yelp listing — "Madventures," Manteca** | https://maps.apple.com/place?place-id=IE34730359837334D | **Independent business listing (not the event).** Confirms a real toy store **"Madventures," 1126 N Main St, Manteca, CA 95336**, 11am–6pm daily (Yelp: ~27 reviews). ⚠ Still listed under the name **"Madventures," not "Reckless Bricks."** ⚠ Address conflict: some directories list **1140** or **1114** N Main St; the cited listing says **1126**. Corroborates the store's existence/address — **not** that a Nov 27 takeover occurred. |
+| **Madventures — own TikTok (self-published)** | (Madventures TikTok; ~Nov 22–23, 2026 posts) | **Primary, self-published by the store** — the origin of the "Reckless Ben takes over Nov 27 / our third store" claim, relayed by The BAM Map. ⚠ Not opened directly this pass (social/YouTube egress-blocked); verify at source before relying. |
+| **Community YouTube (self-published / community)** | https://www.youtube.com/shorts/cauQQiQPEas | **Community/self-published.** A short titled *"Ben's Newest Reckless Bricks Is the Store BAM Sued and Couldn't Stop"* — the community framing of Madventures as Reckless Bricks #3. ⚠ Snippet-level only (egress-blocked). |
+
+**Status & why this is Reported ⚠ (neutrality + anti-laundering).** The Manteca store is **on-topic** — a
+continuation of the Reckless Bricks anti-franchise expansion the archive already tracks (Tucson ~Sep 12;
+Sarasota/"Cosmic Critter Toys" ~Sep 19) — but it fails the multiple-independent-outlet CONFIRMED bar on
+every count:
+- **Occurrence unconfirmed.** The Nov 27 "takeover" is an **announcement** (the store's own TikTok, Nov
+  22–23) relayed by the partisan tracker; **no source confirms it actually happened**, and the Apple Maps
+  listing still reads "Madventures."
+- **Zero independent/mainstream coverage.** No KSL/ABC4/SLTrib/Dexerto/Kotaku/Brick Fanatics/*Manteca
+  Bulletin* item names the Manteca/Madventures store. (The *Manteca Bulletin* hits in search are **old**
+  2018–2020 pieces about the original Bricks & Minifigs store and the unrelated "Gamer's Path," **not**
+  Reckless Bricks.)
+- **"Third store" is imprecise.** The ~Sep 19 "second" store opened under a **different name** ("Cosmic
+  Critter Toys," Sarasota), and the **Tucson** store was **reportedly later closed** (BAM bought out its
+  lease, per Brick Fanatics) — so this does **not** establish three operating Reckless Bricks locations.
+- **The 2024-suit background is single-partisan-sourced** (The BAM Map only) and not docket-verified —
+  cross-check Utah XChange.
+It should **graduate toward CONFIRMED** only once an independent newsroom, or a direct read of a dated
+Manteca opening post/livestream, anchors it.
+
+⚠ **Mis-citation guard (flagged by the verifier, applied here).** Two YouTube livestreams that surface
+under "Reckless Bricks is officially open" / "DAY 2" searches — `2ea228O8iwA` and `itqIAvup5AM` — are the
+**September TUCSON** grand-opening streams (~Sep 12–14, 2026), **not** Manteca. They must **not** be cited
+as evidence the Manteca store opened.
+
+⚠ **PII:** the Manteca store's former franchise operators are **private individuals** and are **omitted**
+here per the archive's no-PII scope — only the public business name/address and the public suit/FDD
+designations are used.
+
+**Leads checked, nothing new to add (duplicate / already owned by open PRs / out of scope / stale):**
+- **BAM's ~Nov 25 stipulated motion** extending its anti-SLAPP response deadline (~Dec 2 → **Dec 15**) —
+  **already owned by open PR #136**; not duplicated.
+- The other **Nov 26 BAM Map entries** (the K-9 report on the Mar 9 stop; BAM's transfer-fee history
+  $5K→$30K; the Williamsburg/Chesapeake store-credit notice; a South Jordan police report; the Tucson
+  operator's fundraiser) are **historical-context / background posts**, **not** new dated developments —
+  **not added**.
+- **Reckless Ben's Danny Jones Podcast #451 (~Nov 23)** → open PR #135. **Tucson "bus" reopening (~Nov 11)**
+  → open PR #134. **Salem franchisees oppose arbitration (~Nov 16)** → open PR #133. **~30-day stay of the
+  "John Doe" suit (~Nov 10)** → open PR #132. **Part 4 release/premiere, Steam game, podcasts** → open PRs
+  #126–#130. **Not re-touched.**
+- **No anti-SLAPP ruling, no new civil settlement, no criminal resolution** surfaced in the **Nov 20–30**
+  window. The **Dec 16, 2026** American Fork criminal preliminary hearing (already recorded) and BAM's
+  **Dec 15** anti-SLAPP response (PR #136) are future/pending.
+- **Reported Tucson Reckless Bricks closure** (BAM bought out the lease, per Brick Fanatics) — related to
+  **open PR #134** (the Tucson "bus" reopening); not re-added here.
+
+**Reddit:** r/RecklessBen **not reachable this pass** — WebFetch "unable to fetch," curl to
+reddit.com/old.reddit.com returned a proxy **403**, and the `.json` endpoints were empty/blocked. Leads
+were gathered via WebSearch only.
+
+> **Verification (two-agent rule).** **Agent A (author)** drafted the Manteca row from WebSearch
+> triangulation (the BAM Map and Apple Maps fetched directly; YouTube/Reddit egress-blocked). An
+> **independent verifier subagent**, given only the claims-as-written and the bare citation URLs, ran its
+> own searches and reported: the **store + address** (Madventures, 1126 N Main St, Manteca) are
+> **independently confirmed** via Apple Maps + Yelp + directory listings, and the **former-BAM-franchise**
+> status is corroborated by third-party directories; but the **Nov 27 "takeover" is announced-only**
+> (self-published TikTok via the partisan BAM Map), with **no independent/mainstream coverage** and no
+> confirmation it occurred; the **2024 suit (No. 240400022)** is **plausible but single-partisan-sourced**
+> (BAM Map only; not on CourtListener; the procedural-dismissal reading is internally consistent but
+> uncorroborated — cross-check Utah XChange). The verifier made one **material correction, applied here**:
+> the two "officially open / DAY 2" YouTube livestreams are the **September Tucson** opening, **not
+> Manteca**, and are **not** cited as Manteca evidence. The verifier independently confirmed **no bigger
+> Nov 20–30 development** (no anti-SLAPP ruling, settlement, or criminal resolution) beyond the already-
+> recorded Dec-15 extension / Dec-16 hearing, and flagged the **reported Tucson closure** as worth tracking
+> (related to PR #134). Both agents agree the Manteca item clears only the **Reported ⚠** bar.
+> **Translations:** English-only this pass — the i18n re-seed (`scripts/translate.mjs`) needs a follow-up
+> pass (no API key in this environment). **Follow-ups:** (a) a dated Manteca opening post/livestream or an
+> independent newsroom naming the store; (b) the 2024 case on Utah XChange; (c) whether the Tucson store
+> ultimately closed or reopened.
