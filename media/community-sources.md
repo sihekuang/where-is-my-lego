@@ -259,6 +259,14 @@ these passes ran largely at **WebSearch-snippet level** (egress-blocked direct f
 consolidation added **no claim and raised no status** — see [*2026-10-24 update — watcher PR
 consolidation pass*](#2026-10-24-update--watcher-pr-consolidation-pass) at the very end.
 
+**News watcher pass 2026-12-02** — three genuinely new, non-duplicate developments since the Oct 21–22
+frontier: Schneider's **Part 4 video "I took over Bricks and Minifigs"** and his companion **satirical
+Steam game *"We Steal From Old People: The Game!"*** (both **~Nov 10, 2026**; the video + game existence
+and date **CONFIRMED** independent of the partisan tracker — Wikipedia / creatordb.app / the Steam store
+page / Dexerto), and a reported **~Nov 10 federal order staying BAM's entire "John Doe" unmasking suit**
+(No. 2:26-cv-00895) through **Dec 10, 2026** (**Reported ⚠**, single party-aligned source — The BAM Map)
+— see [*2026-12-02 update*](#2026-12-02-update--news-watcher-pass) at the very end.
+
 > ⚠ **Bias & provenance.** The material gathered so far comes largely from **r/RecklessBen**, a
 > **defense-aligned** (pro-Schneider / pro-Mansell) community, and most of the hosts below are
 > **community mirrors** (Google Drive, Proton Drive, Pastebin, Imgur), not official court/agency systems.
@@ -3102,3 +3110,74 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-02 update — news watcher pass
+
+**Three genuinely new, dated, non-duplicate items** since the archive's Oct 21–22 frontier (the most
+recent recorded developments were the ~Oct 16 unmasking-subpoena stay and the Oct 21 Techdirt pickup of
+it). All three post-date everything on `main`.
+
+**1. Schneider's Part 4 video — "I took over Bricks and Minifigs" (~Nov 10, 2026).** His **fourth main
+installment** (~56 min; YouTube `rS4VMlwf2qM`), chronicling the **"Reckless Bricks"** anti-franchise
+rebrand of former BAM stores. Added to [`primary-sources.md`](./primary-sources.md) and the
+[`timeline`](../timeline.md). **Existence / title / ~Nov 10 date are CONFIRMED independent of the
+partisan tracker** — **Wikipedia's external-videos list** links the same video id (`rS4VMlwf2qM`, labeled
+"part 4") and **creatordb.app** (analytics aggregator, page current to Dec 1, 2026) lists the title,
+Nov 10 release, 56-min runtime, and ~10.2M views in ~three weeks. ⚠ The **~Nov 4 Los Angeles premiere**
+and the **~6.1M-by-Nov-13** view figure rest **only on The BAM Map** (partisan) — *Reported ⚠*. A
+reupload/mirror id (`jev2-jkucWo`) also circulates; the canonical id is `rS4VMlwf2qM`.
+
+**2. Schneider's satirical Steam game — *"We Steal From Old People: The Game!"* (Nov 10, 2026).** Released
+with indie studio **One Big Sip** (developer + publisher); an Action-Roguelite that **inverts** his
+investigation (the player is the LEGO-thief villain). Added to [`primary-sources.md`](./primary-sources.md)
+and the [`timeline`](../timeline.md). **Existence / title / release date CONFIRMED** — the **Steam store
+page** (app **5051080**, release "Nov 10, 2026"), **Dexerto** (Nov 10, 2026), and **Wikipedia** (citing the
+Steam page). ⚠ The co-founder names **Dayton Mills** (indirectly corroborated via the Steam dev link) and
+**Zack Harmon** are **single-sourced to Dexerto**. A parody/tie-in product, not a development on the merits.
+
+**3. ~Nov 10, 2026 federal stay in the "John Doe" unmasking suit (No. 2:26-cv-00895, D. Utah).**
+Magistrate Judge **Dustin B. Pead** reportedly granted a **stipulated motion** (filed by BAM, joined by the
+site's "Publisher") **staying all proceedings and discovery** — including the ~Sep 30 subpoenas — **through
+Dec 10, 2026**, holding the Publisher's two motions (incl. the motion to quash) **in abeyance**, keeping the
+Oct 16 interim stay and seal in effect, and setting **status reports due Dec 3, 2026**. Added to the
+[`timeline`](../timeline.md) as **Reported ⚠**. ⚠ The order and all its terms trace **solely to The BAM
+Map** — the defense-aligned site that is itself the **target** of this suit — read at WebSearch-snippet
+level; **no mainstream outlet and no reachable docket entry** corroborates it (CourtListener/PACER
+egress-blocked this pass). The case's **number / court / DTSA basis / Barlow–Pead assignment ARE**
+independently corroborated (CourtListener docket **74856038**; Justia **2:2026cv00895**).
+
+**Leads checked, nothing added (single partisan source, procedural, out of scope, or stale):**
+- **Oct 20, 2026 Salem/Gorman mediation reportedly did not settle**; **Nov 16 filings opposing arbitration**
+  — single-source (The BAM Map); procedural, not an adjudicated event. Watch for a docket/mainstream read.
+- **Nov 25, 2026 stipulated motion** in the removed federal *BAM v. Schneider* case (No. 2:26-cv-00593) to
+  **extend BAM's anti-SLAPP response from Dec 2 → Dec 15, 2026**; **Nov 4 Johnson supplement / dismissal
+  memo** (BAM response due Dec 1) — single-source (The BAM Map); procedural scheduling, no ruling.
+- **Nov 2, 2026 *Booker v. American Fork*** pro se suit — relation to this matter is **ambiguous** (possibly
+  the contested traffic-stop thread, cf. the ~Jun 1 Det. Bronson Kitchen row), single-source; **not added**.
+- The **Aug 19 Mansell settlement** is sometimes cross-referenced in new coverage (e.g. Dexerto's Nov 10
+  game piece says "the two parties have since reached a settlement") — that is the **already-archived
+  Mansell settlement**, **not** a new BAM–Schneider settlement. **No settlement with Schneider is reported.**
+- **American Fork criminal preliminary hearing** remains set for **Dec 16, 2026** (future, unchanged).
+
+**Reddit:** r/RecklessBen was **not reachable this pass** — WebFetch to reddit.com (www + old) failed, a
+`curl` to old.reddit.com returned an empty body (proxy/host not allowed), and a `site:reddit.com/r/RecklessBen`
+WebSearch surfaced no subreddit posts. Leads were gathered via WebSearch + The BAM Map's own "Updates" page.
+
+> **Verification (two-agent rule).** Agent A (author) drafted the three items from WebSearch + a direct
+> read of Dexerto (Nov 10 game article) and The BAM Map's Updates page. An **independent verifier
+> subagent**, given only the claims-as-written and bare citation URLs, re-opened each source and reported:
+> **(1)** the **Steam game** — Nov 10 date, title, premise and studio **CONFIRMED** three ways (Steam store
+> page app 5051080 + Dexerto + Wikipedia); the **Zack Harmon** co-founder name is **Dexerto-only** (only
+> Dayton Mills is indirectly corroborated via the Steam dev link); the article's "settlement" reference is
+> the **Mansell** settlement, **not** a new Schneider settlement. **(2)** the **Part 4 video** — existence,
+> title and **Nov 10** upload **CONFIRMED** via **Wikipedia** (same video id `rS4VMlwf2qM`) + **creatordb.app**,
+> independent of the partisan tracker; the **Nov 4 LA premiere** and **~6.1M-by-Nov-13** figure are
+> **single-partisan-sourced (⚠)**. **(3)** the **Nov 10 federal stay** — the case **metadata** (No.
+> 2:26-cv-00895, D. Utah, Barlow/Pead, DTSA §1836(b)) is **CONFIRMED** independently (CourtListener docket
+> 74856038; Justia); the **Nov 10 stay order and all its terms rest ONLY on The BAM Map** (the suit's target)
+> and could **not** be confirmed on the docket (CourtListener/PACER/Justia all egress-blocked, curl denied),
+> with the material nuance that it was a **stipulated/joint** filing granted the same day. Both agents agree:
+> the **game and video** clear the **CONFIRMED** bar for existence/date (with the flagged ⚠ details Reported),
+> and the **Nov 10 stay** clears only **Reported ⚠**. **Follow-ups:** a PACER/CourtListener docket read of
+> the Nov 10 order (No. 2:26-cv-00895) or an independent outlet; the Dec 3 status reports and the Dec 10 stay
+> expiry; the Dec 15 (extended) anti-SLAPP briefing; and the Dec 16 American Fork criminal prelim.
