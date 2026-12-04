@@ -3102,3 +3102,64 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-04 update — news watcher pass
+
+A **quiet, stay-period** run. The archive `main` runs through the **2026-10-24 consolidation**; everything
+from ~late Oct through **~Nov 27, 2026** sits in **still-open watcher PRs #124–#138** (frontier = open PR
+#138, Dec 2 watcher, carrying the ~Nov Part 4 / Steam game and the ~Nov 10 *Doe*-suit stay). The one movement
+that **post-dates** that frontier is thin, single-partisan-source procedural activity in the **secondary Salem
+suit**. The substantive clocks are all **imminent/future**: the *Doe*-suit joint status report (~**Dec 3**),
+the ~30-day *Doe* stay expiry (~**Dec 10**), Reckless Ben's anti-SLAPP response (proposed ~**Dec 15**), and the
+**American Fork criminal preliminary hearing (Dec 16)**.
+
+**One new timeline row added. Nothing was marked CONFIRMED.**
+
+### Genuinely new (~Dec 1, 2026)
+
+| # | Finding | Lands in | Status |
+|---|---|---|---|
+| 1 | **~Dec 1, 2026 — BAM files a reply in the Gormans' Salem suit, pressing arbitration and arguing the six proposed new defendants are its "agents."** In *Law-Gorman v. BAM Franchising* (Utah Business & Chancery Court No. **260200029**, Judge Rita Cornish), BAM reportedly filed a **reply (dated Dec 1, 2026, ~15 days after the Gormans' ~Nov 16 opposition)** in support of its *"Motion to Stay and Compel Mediation and Then Arbitration,"* arguing arbitration is **"the only step remaining"** and that the six people/companies the Gormans seek to add as defendants **"are BAM's agents, and they are entitled to enforce the arbitration agreement."** The reply reportedly **runs ~21 pages (about twice the limit)**, filed with a **request for leave the same day**; **no ruling** as of Dec 1. | `timeline.md` (new `~Dec 1, 2026` row) | **Reported ⚠** — sole source is **The BAM Map** (thebammap.com/updates, Dec 2 entry — defense-aligned community tracker); not docket-verified; no mainstream corroboration. |
+
+**Anti-laundering note:** this is a **secondary-suit** procedural beat (the Gormans' Salem case, *not* the core
+Reckless Ben matter), sourced **only** to the partisan tracker The BAM Map and not independently corroborated —
+hence **Reported ⚠**, not CONFIRMED. The **case number / court / Judge Cornish** are *not* in the BAM Map entry;
+they are carried from the archive's existing ~Mar 2026 Gorman-suit row (which anchors them to the complaint /
+KOIN / community mirrors) and are attributed there, not to the tracker. BAM's and the Gormans' positions are each
+side's **unadjudicated contentions**.
+
+**Leads checked, nothing new to add (already owned by open PRs, out of scope, or future-dated):**
+- **~Nov 27 Manteca "Madventures" / Reckless Bricks third store** → open PR #137. **~Nov 25 further anti-SLAPP
+  response extension** → open PR #136. **~Nov 23 Danny Jones Podcast #451** → open PR #135. **~Nov 16 Salem
+  franchisees' opposition to the compel-arbitration motion** → open PR #133 (the Dec 1 reply added here is BAM's
+  *answer* to that opposition — a distinct, newer beat). **~Nov 11 Tucson "bus" reopening** → #134. **~Nov 10
+  *Doe*-suit ~30-day stay / Part 4 / Steam game** → #130/#132/#138.
+- **BAM Map "David Najar was the man in Coffeezilla's clip" (Dec 2 entry)** — **deliberately not added.** It is a
+  partisan identification of a private individual by name based on image/voice comparison; it is not a verifiable
+  case development and brushes the archive's PII/neutrality scope. Left out.
+- **The ~Dec 3 *Doe*-suit joint status report, the ~Dec 10 stay expiry, the ~Dec 15 anti-SLAPP response, and the
+  Dec 16 American Fork criminal prelim** — **future/not-yet-filed** this pass; no order or filing surfaced. Watch
+  for these next.
+- **Any anti-SLAPP ruling in *BAM v. Schneider* (2:26-cv-00593)** and **any ruling on the *Doe*-suit motion to
+  quash** — **none surfaced** this pass; both remain pending.
+
+**Reddit:** r/RecklessBen was **not directly reachable** this pass — `old.reddit.com` is not an allowed host for
+this session (WebFetch refused), `www.reddit.com` (incl. the `.json` endpoint) returned an HTML wall rather than
+JSON to `curl`/WebFetch, and a `site:reddit.com/r/RecklessBen` WebSearch surfaced no subreddit posts. The
+community signal was instead taken from **The BAM Map's own "Updates" feed** (the subreddit's pinned resource
+hub tracks the same filings), whose newest entries this pass were **Dec 2, 2026**.
+
+> **Verification (two-agent rule).** Agent A (author) drafted the Dec 1 reply item from a direct WebFetch of
+> thebammap.com/updates and attempted docket/news corroboration (the bricksminifigslawsuit.pages.dev mirror is
+> stale — Jun 12, 2026 — and carries no reply/ruling; no mainstream outlet covers it). An **independent verifier
+> subagent**, given only the claims-as-written and the bare BAM Map URL, re-opened that page and reported: the
+> **Dec 2 entry exists** and **SUPPORTS** every quoted specific — *"only step remaining,"* the *"agents …
+> entitled to enforce the arbitration agreement"* framing, the **~21-page / "about twice the limit" / request
+> for leave the same day** detail, the **"15 days after the Gormans' opposition"** timing, and the **"no ruling …
+> through December 1, 2026"** status. The verifier independently confirmed the **case / parties / court / Judge
+> Cornish / stay-and-compel motion** exist (complaint snippet + the stale community archive) but found **no
+> independent source for the Dec 1 reply itself**, and **flagged that the case number, court, and judge are not
+> stated in the BAM Map entry** (they must be attributed to the complaint/docket, not the tracker — applied
+> above). Both agents agree the item clears only the **Reported ⚠** (single partisan source) bar — **not**
+> CONFIRMED. **Follow-ups:** a court-docket entry (Utah XChange / Business & Chancery Court No. 260200029) or any
+> mainstream outlet carrying the Dec 1 reply; and the court's ruling on the stay-and-compel-arbitration motion.
