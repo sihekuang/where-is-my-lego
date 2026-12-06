@@ -3102,3 +3102,65 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-06 update — news watcher pass
+
+First watcher pass since the 2026-10-24 consolidation (archive frontier: **~Oct 21–22, 2026**). Over
+this ~6-week window the dispute's **litigation was quiet-to-procedural** — no merits ruling, settlement,
+remand, or newly *filed* criminal charge surfaced from any mainstream outlet — but **Schneider's public
+campaign produced two genuinely new, dated items**: he finally **released his long-teased "Part 4"**
+(~Nov 10) and **opened a third "Reckless Bricks" store** (~Nov 27). Both are added as `timeline.md` rows,
+and Part 4 also as a `primary-sources.md` catalog entry. Both are **Reported ⚠** — corroborated across a
+creator-stats tracker (**CreatorDB**) + the partisan community tracker (**The BAM Map**) + Schneider's own
+channel, but **no independent mainstream newsroom carried either**, and YouTube/CourtListener were
+egress-blocked (no first-hand metadata or docket read).
+
+| # | New item | Where filed | Status / sourcing |
+|---|---|---|---|
+| 1 | **"Part 4" — "I took over Bricks and Minifigs" (~Nov 10, 2026, ~56 min, id `rS4VMlwf2qM`).** The actual release of the video *teased since June* — reframing the saga around recruiting BAM franchisees to defect to his "Reckless Bricks" brand (the Tucson operator on board). ~6.1M views in 3 days (The BAM Map) / ~10.2M by ~Dec 1 (CreatorDB). | `timeline.md` (~Nov 10 row); `primary-sources.md` (Reckless Ben YouTube table) | **Reported ⚠** — title/date/length corroborated across **CreatorDB + The BAM Map + youtubesummary** (title↔id); **no mainstream outlet**; YouTube metadata egress-blocked (watch page = footer only), so date/length/views are tracker-sourced and channel attribution corroborated-not-first-hand; contents are Schneider's partisan narrative. The in-video **$225K–$398K "demand letter"** figure (StudSource, Schneider-narrated; = the same alleged demand he earlier called *"millions"*) is an **ALLEGATION** — no document shown, BAM silent. |
+| 2 | **Third "Reckless Bricks" store — "Madventures," Manteca, CA (~Nov 27, 2026).** A former BAM franchise location (~2018–Aug 2023, "mutual termination") "switches sides"; Schneider posts (reported title) *"Taking over another Bricks and Minifigs."* Third such store after Tucson (~Sep 12) and Sarasota's "Cosmic Critter Toys" (~Sep 19). | `timeline.md` (~Nov 27 row) | **Reported ⚠** — **CreatorDB** + **The BAM Map** + store's own posts/video; **no mainstream outlet**; exact video title/date not first-hand (YouTube blocked). Store operators omitted (no-PII); public business name only. Context: BAM's earlier Utah suit vs. the Madventures operators (Case 240400022, ~Jan 2024) was dismissed *without prejudice* ~Aug 26, 2024 (no claim adjudicated). |
+
+**Leads checked, nothing qualifying (community/partisan-only; NOT added, or already recorded):**
+- **~Nov 10 stipulated 30-day stay in the *BAM v. Does* "BAM Map" unmasking suit** (No. 2:26-cv-00895;
+  reportedly Mag. Judge Pead; discovery/subpoenas stayed through Dec 10; parties to report by Dec 3).
+  **The BAM Map is the sole source** — no Techdirt follow-up, no independent newsroom, no docket read this
+  pass (CourtListener 403). The archive's Oct 16/21 stay thread already stands **Reported ⚠**; this
+  further party-aligned-only datapoint is **not added**.
+- **~Nov 25 stipulated extension of the defendants' anti-SLAPP response deadline** (Dec 2 → Dec 15) and
+  **~Nov 3 defense supplement** asking Judge Barlow to dismiss the RICO/defamation claims with prejudice
+  (BAM to respond by Dec 1), in *BAM v. Schneider* (No. 2:26-cv-00593). **The BAM Map only** — no
+  mainstream coverage, no docket read. **Not added.**
+- **~Oct 20 Salem/Gorman-case mediation** (no settlement) + **Nov 16 filings opposing BAM's arbitration
+  motion** + a **~Dec 1 BAM arbitration reply**; and a **~Nov 2 pro se civil suit by Aaron Booker vs.
+  American Fork** (a distinct dashcam-traffic-stop matter). **The BAM Map only. Not added.**
+- **American Fork criminal preliminary hearing** — still set **Dec 16, 2026** (already recorded;
+  future/unchanged).
+- **Tucson "reopening" (~Nov 11, Veterans Day):** corroborated by trackers — but it was a **mobile
+  "Reckless Bricks" bus**, **not** the original Houghton Rd storefront (which was locked out /
+  "Temporarily Closed" ~Sep 17). Noted here as a nuance; not a standalone row.
+- The **Oct 14 federal civil-rights suit vs. American Fork** reportedly bears case no.
+  **2:26-cv-01008 (Judge Robert J. Shelby)** per The BAM Map — a single partisan source for the number;
+  the existing ~Oct 14 row is left as-is (**cross-check PACER** before adopting it).
+
+**Reddit:** r/RecklessBen was **not reachable this pass** — WebFetch to `reddit.com/r/RecklessBen/new.json`
+and `www.reddit.com` both failed ("unable to fetch"), and a `site:reddit.com/r/RecklessBen` WebSearch
+surfaced no subreddit posts. Leads were gathered via WebSearch + the community tracker thebammap.com
+(read via WebFetch).
+
+> **Verification (two-agent rule).** Agent A (author) drafted items 1–2 from WebSearch triangulation
+> (CreatorDB read twice; The BAM Map updates page; youtubesummary; and an extended WebSearch that
+> independently described Part 4's franchisee-recruitment content and the Manteca/Madventures store). An
+> **independent verifier subagent**, given only the claims-as-written and the bare citation URLs, ran its
+> own searches and reported: the **title + ~Nov 10 date + ~56-min length** of "Part 4" are
+> **independently confirmed by two trackers (CreatorDB *and* The BAM Map)**, the **id↔title** mapping by
+> CreatorDB + youtubesummary, and the **Manteca/Madventures third store** (former BAM 2018–Aug 2023; the
+> dismissed 2024 Utah suit) by The BAM Map + CreatorDB + the store's own posts. It could **not** read the
+> YouTube page (footer only), found **no mainstream newsroom** covering the Nov 10 video, the Manteca
+> store, or the Nov 11 bus, and flagged the **$225K–$398K demand-letter figure as single-source
+> (StudSource), derived entirely from Schneider's on-camera narration** — carried here only as an
+> ALLEGATION. It also flagged the **title ambiguity** (Sep 12 *"Taking over Bricks and Minifigs"*
+> `KALYYH1pWCM` vs. Nov 10 *"I took over Bricks and Minifigs"* `rS4VMlwf2qM`) — kept distinct here. Both
+> agents agree items 1–2 clear only the **Reported ⚠** bar, **not** CONFIRMED. **Follow-ups:** (a) any
+> mainstream (Dexerto/Brick Fanatics/KSL/ABC4) coverage of Part 4 or the Manteca store; (b) a first-hand
+> YouTube metadata read of `rS4VMlwf2qM`; (c) docket reads (PACER/CourtListener) for the Nov 10 stay, the
+> anti-SLAPP motion, and the Dec 16 American Fork prelim.
