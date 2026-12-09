@@ -3102,3 +3102,60 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-09 update — news watcher pass
+
+**Frontier note.** The merged archive on `main` reaches ~Oct 21–22, 2026; a large backlog of **open
+watcher PRs (#124–#143)** pushes the effective frontier to **~Dec 1–2, 2026** (BAM's Dec 1 reply in
+the Gormans' Salem suit, the Nov 28–29 Reckless Ben videos, "Part 4," the ~Nov 10 *Doe*-suit stay,
+the Manteca "Reckless Bricks" store, etc.). This pass looked only for developments **newer than
+~Dec 1 and not already in an open PR**, i.e. the **Dec 2–9** window.
+
+**One new, verified development — added to [`timeline.md`](../timeline.md) (~Dec 8 row) and
+[`news-articles.md`](./news-articles.md).** A **Bricks & Minifigs franchise in Sioux Falls, South
+Dakota** (2804 W. 41st St.) **reopened Dec. 8, 2026 as the independent, locally/female-owned
+"Dakota Bricks,"** owner **Jenn Dean** (franchise opened 2022) dropping the Bricks & Minifigs
+branding. **CONFIRMED** (rename / independent reopening) by **two independent local newsrooms** —
+**SiouxFalls.Business** and **KELOLAND/KELO** (byline Quinn Gienapp, via Yahoo), both read directly.
+⚠⚠ **No source ties the rebrand to the controversy:** the two original local reports make no such
+link, and Dean cites only local, independent, female ownership. Some aggregator headlines reportedly
+frame it as controversy-driven, but **this pass could not read any such article** (a checked
+NewsNation URL was bot-walled and its slug looks like a general saga backgrounder — a likely
+mis-citation), so that framing is **not adopted** and NewsNation is **not cited** as support. The
+item is recorded **for context** (a BAM franchise going independent during the controversy, amid the
+documented franchise fallout), with the **causal connection explicitly unestablished** — mirroring
+the archive's handling of the "Legally Mine" registry change. It is **distinct** from the former-BAM
+stores that reportedly "switched sides" to Schneider's "Reckless Bricks" brand.
+
+> **Verification (two-agent rule).** Agent A (author) drafted the item from direct reads of
+> SiouxFalls.Business and the KELOLAND/KELO (Yahoo) story, plus WebSearch for the national framing. An
+> **independent verifier subagent**, given only the claims-as-written and the bare citation URLs,
+> re-opened each source. It **independently confirmed** the rename's core facts across both
+> independent local outlets (new name "Dakota Bricks," 2804 W. 41st St., owner Jenn Dean, Tue Dec 8
+> reopening, independent + locally/female-owned, continues buy/sell/trade, Dec 11–12 celebration) →
+> **CONFIRMED**. It **required three softenings**, all applied: (1) franchise start is **2022**, not
+> "2021–2022" (KELO's "past five years" is community tenure, not a franchise-start date); (2) sources
+> say the store is "now independent," not that the franchise was formally **terminated** — so the row
+> says it "drops the branding / goes independent," not that it "ended the agreement"; (3) the word
+> "flexibility" is in neither source and was removed. Most important, it **could not verify** any
+> national/aggregator article tying the rebrand to the controversy — the lone NewsNation citation was
+> unreadable (PerimeterX wall) and likely about a different story — so the **controversy connection
+> was downgraded to "unestablished/unadopted"** and the NewsNation source dropped. Both agents agree:
+> **rename = CONFIRMED; controversy tie = not sourced.**
+
+**Checked but deliberately NOT added (below the bar / off-scope):**
+- **~Dec 8 — Ammon & Matthew McNeff vs. a former lawyer's fee claim** over the **"Legally Mine"**
+  arbitration (Dec 4 filing ahead of a Dec 9 hearing): sourced **only to The BAM Map** (partisan),
+  no independent corroboration, and it concerns **Legally Mine** — an entity this archive treats as
+  **background / not a party** to the BAM–Reckless Ben matter. Off-scope and single-partisan-sourced.
+- Imminent/future case clocks produced no surfaced filing/order this pass: the *Doe*-suit stay expiry
+  (~Dec 10), the anti-SLAPP response (~Dec 15), and the **American Fork criminal preliminary hearing
+  (Dec 16)** are all still future as of this run.
+
+**Reddit note.** r/RecklessBen was **unreachable** this pass — WebFetch refused `reddit.com`, and the
+`old.reddit.com` / `www.reddit.com` `.json` endpoints returned an empty/blocked response to `curl`
+with a desktop UA (consistent with prior passes). Community signal was taken from **The BAM Map**'s
+Updates feed and corroborated against independent mainstream/local outlets before anything was added.
+
+**Translations.** `scripts/translate.mjs` was **not** run (no `ANTHROPIC_API_KEY` in this
+environment); the i18n pass is a required follow-up after merge.
