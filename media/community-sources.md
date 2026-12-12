@@ -3102,3 +3102,60 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-12 update — news watcher pass
+
+Automated watcher pass (**2026-12-12**). The committed archive on `main` runs through **~Sep 2 –
+Oct 22, 2026**; a stack of **still-open watcher PRs (#124–#145)** carries the unmerged frontier to
+**~Dec 10–11, 2026** (the Nov "Part 4" / Steam-game / Nov 28–29 follow-up videos, the ~Nov 27 Manteca
+"Reckless Bricks" store, the ~Dec 1 Gorman-suit arbitration reply, the ~Dec 8 Dakota Bricks /
+Sioux Falls rebrand, and the ~Nov 10 *Doe*-suit stay). This pass looked only for developments
+**newer than ~Dec 10 and not already in an open PR** (the **Dec 11–12** window), and found **one**
+that qualified.
+
+**New primary source — Dec 12, 2026 YouTube video *"About to go to court"* (`SG_WQ_ubMNg`).**
+Catalogued in [`primary-sources.md`](./primary-sources.md) (Reckless Ben YouTube table). Published
+**2026-12-12 16:35 UTC** on his official channel (@RecklessBen, `UC_UE7maDDe8OqqC8-TtXaKg`);
+description *"Come to Sioux Falls to meet me today!"* ⚠ **The title names no court**; the
+subject/proceeding is **unsourced and not adopted** — only the neutral fact of the upload is
+recorded. **Not** added to [`timeline.md`](../timeline.md) (a media catalog item, not an adjudicated
+or independently sourced event).
+
+### Two-agent verification (per CLAUDE.md)
+
+- **Agent A (author)** read the channel RSS feed directly (title / video id / publish timestamp /
+  view count) and attempted the watch page (egress-blocked — footer only).
+- **Agent B (independent verifier subagent)**, given **only** the claim-as-written and the bare
+  source URLs (not A's notes), re-opened the RSS feed itself and independently **CONFIRMED**:
+  `<yt:videoId>SG_WQ_ubMNg</yt:videoId>`, `<title>About to go to court</title>`,
+  `<published>2026-12-12T16:35:12+00:00</published>`, author **"Reckless Ben"** / channel
+  `UC_UE7maDDe8OqqC8-TtXaKg`, that it is the **newest** entry (next-newest = the Nov 29 *Exposing the
+  "Whistleblowers"*), and ~205K views. The watch page was **COULD-NOT-ACCESS**. B **flagged** that
+  the description is *"Come to Sioux Falls to meet me today!"* and that **no source names a
+  court/hearing** — so the title's "court" reference is **not asserted**. Both agents agree:
+  existence / title / channel / date = **CONFIRMED** (direct primary read); subject = **unsourced,
+  not adopted**.
+
+### Leads checked — NOT added
+
+- **~Dec 11 *"Presented by Reckless Bricks"* banner at the Dakota Bricks (Sioux Falls) grand
+  opening** — sole source **The BAM Map** (partisan tracker); no independent corroboration surfaced
+  this pass (a targeted search for "Dakota Bricks" + "Reckless Bricks" returned nothing). The
+  **Dakota Bricks store is already the subject of open watcher PR #144**, which — correctly, on its
+  own sources — records the rebrand as **CONFIRMED but with no sourced tie to the controversy**.
+  This pass does **not** re-open or override that PR; the new "Reckless Bricks"-tie claim is left for
+  a future pass that can corroborate it independently of The BAM Map. (The Dec 12 video's
+  "Come to Sioux Falls" description is *consistent with* a Sioux Falls appearance but does not itself
+  confirm the banner.)
+- **~Dec 8–9 Legally Mine arbitration / former-lawyer fee suit** (BAM CEO Ammon & COO Matt McNeff) —
+  single-partisan-sourced (The BAM Map), and concerns **Legally Mine**, an entity the archive treats
+  as background / not a party; off-scope (already declined by open PR #144).
+- **Future case clocks unchanged:** the anti-SLAPP response (~Dec 15) and the **American Fork
+  criminal preliminary hearing (Dec 16, 2026)** had produced no surfaced filing/order this pass.
+
+### Reddit
+
+**r/RecklessBen was unreachable** this pass — WebFetch refused `old.reddit.com`; a desktop-UA `curl`
+to the `.json` endpoint returned only an anti-bot interstitial HTML page, not JSON; and a
+`site:reddit.com/r/RecklessBen` search surfaced no December posts. Community signal was taken from
+The BAM Map and the channel RSS, and corroborated at the primary source before anything was recorded.
