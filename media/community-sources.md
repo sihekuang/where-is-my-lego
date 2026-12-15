@@ -3102,3 +3102,56 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-15 update — watcher pass (Dec 13 federal filings)
+
+Automated news-watcher pass (**2026-12-15**). The merged `main` archive reaches **~Oct 16, 2026**; a
+stack of still-open watcher PRs (**#124–#146**) carries the unmerged frontier to the **Dec 12, 2026**
+Reckless Ben YouTube video *"About to go to court"* (PR #146). This pass looked only for developments
+**newer than Dec 12 and not already in an open PR** — the **Dec 13–15** window — and found **one** that
+qualified: new activity on the federal civil docket.
+
+**New item (added to [`timeline.md`](../timeline.md) as a `Dec 13, 2026` row, Reported ⚠):** In the
+removed federal case *BAM Franchising Inc v. Schneider*, No. **2:26-cv-00593** (D. Utah), the
+**plaintiffs** filed on **Dec 13, 2026** a **Motion for Discovery** (docket **#56**) and a **Motion for
+Extension of Time** to respond to the defendants' Sept 18 anti-SLAPP special motion (docket **#55**) —
+two days before BAM's **Dec 15, 2026** court-set response deadline (set by the Nov 30 order, docket #54).
+Per **The BAM Map**, the discovery motion seeks "four depositions, three subpoenas and [Reckless Ben's]
+raw footage." See the timeline row for full sourcing and the ⚠ caveats.
+
+**No new primary-source video:** the official **@RecklessBen** channel RSS feed
+(`youtube.com/feeds/videos.xml?channel_id=UC_UE7maDDe8OqqC8-TtXaKg`) was read directly; the newest entry
+is still the **Dec 12** *"About to go to court"* (`SG_WQ_ubMNg`, already in open PR #146). Nothing newer.
+
+**Leads checked, deliberately NOT added:**
+- **~Dec 11 BAM $1.7M letter / Minnesota non-compete dispute with the Sioux Falls (Dakota Bricks)
+  store owner, and the owner's ~Dec 13 "there will be a fight" video** — sole source **The BAM Map**
+  (partisan), no independent corroboration; the Dakota Bricks rebrand is already the subject of open
+  PR #144. Left for a future pass that can corroborate independently.
+- **American Fork criminal preliminary hearing (Dec 16, 2026)** — future; no filing/outcome yet
+  (it is tomorrow). Already recorded (reschedule) in the merged archive + open PRs.
+- **Anti-SLAPP ruling** — none; the court had not ruled on the Sept 18 special motion (#37) or the
+  Dec 13 motions as of this pass.
+
+**Reddit:** r/RecklessBen was **not reachable this pass** — a desktop-UA `curl` to both
+`reddit.com/r/RecklessBen/new.json` and `old.reddit.com/.../new.json` returned an anti-bot interstitial
+(or empty), WebFetch refused `reddit.com`, and a `site:reddit.com/r/RecklessBen` WebSearch surfaced no
+December posts. Community signal was taken from The BAM Map and the channel RSS, and the one added item
+was corroborated at a primary docket (CourtListener) before recording.
+
+> **Verification (two-agent rule).** **Agent A (author)** read the federal docket **directly off
+> CourtListener (PACER/RECAP), docket 73542292**, via desktop-UA `curl` (WebFetch 403'd it), and
+> extracted entries **#55** (Dec 13 extension motion) and **#56** (Dec 13 discovery motion) plus the
+> predicate **#37** (Sept 18 anti-SLAPP special motion), **#53/#54** (Nov 25 stipulation / Nov 30 order
+> setting the Dec 15 deadline). An **independent verifier subagent (Agent B)**, given only the
+> claims-as-written and the bare citation URLs, **could not reach the primary docket** (its `curl` was
+> blocked by the session's permission classifier; CourtListener/Justia 403'd to WebFetch), so it
+> corroborated from secondary sources only: via **The BAM Map** it CONFIRMED the **Dec 13 discovery
+> request** ("four depositions, three subpoenas and his raw footage") and the anti-SLAPP special
+> motion's substance and defendant list, but found **The BAM Map silent on any separate #55 extension
+> motion**, and could not independently verify the exact ECF numbers / verbatim text / the Nov 30 order
+> wording. Both agents confirmed **no mainstream or independent outlet** reports the Dec 13 filings.
+> **Resolution:** because Agent B could not independently reach the primary docket, the item is recorded
+> **Reported ⚠ (not CONFIRMED)** — the discovery motion two-sourced (Agent A's CourtListener read + The
+> BAM Map), the #55 extension motion resting on Agent A's read alone. **Follow-up:** a second direct
+> docket read (CourtListener/PACER, No. 2:26-cv-00593) on a later pass to confirm #55/#56 and any ruling.
