@@ -3102,3 +3102,59 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-15 update — watcher pass (second sweep)
+
+A second automated watcher pass on **2026-12-15**. (The day's **first** pass is the separate
+`auto/news-20261215T001253Z` PR, which carried the frontier to the **Dec 13** main-case motions.)
+This sweep looked only for developments **newer than Dec 13 and not already in an open watcher PR**,
+and found **one**, read directly from the federal court record:
+
+- **Dec 3–4, 2026 — in BAM's _separate_ "John Doe" unmasking suit** (*BAM Franchising, Inc. v.
+  Does 1-10*, No. **2:26-cv-00895**, D. Utah), **BAM and the anonymous publisher of _The BAM Map_
+  jointly moved (Dkt. #52, Dec 3) to extend the Nov 10 stay seven days — through Dec 17, 2026 —
+  citing ongoing settlement discussions** that may moot the pending unmasking motions; a **Dec 4
+  order (#53)** followed (text not freely available). Recorded as a new `timeline.md` row.
+  **CONFIRMED** for the motion (two-agent direct docket read); the **#53 order's disposition is
+  Reported ⚠**. Notable as the anonymous-speech / source-unmasking fight pausing for direct talks
+  between BAM and the very operator it is suing to unmask; the publisher is named in the filing only
+  as "the Anonymous Non-Party Publisher of thebammap.com" (no PII).
+
+**Leads checked, nothing new to add (already in an open PR, future, or unverifiable):**
+- **Main federal case** (2:26-cv-00593): the docket tops out at **#56 (Dec 13)** — BAM's Dec 13
+  **Motion for Discovery (#56)** + **Motion for Extension of Time (#55)** are **open PR #147**
+  (today's first pass). **No ruling** on them yet, and BAM's anti-SLAPP response (due **Dec 15**) was
+  **not yet on the docket** this pass.
+- **American Fork criminal preliminary hearing (Dec 16, 2026)** — future (tomorrow); no filing or
+  outcome yet.
+- **No new Reckless Ben video since Dec 12** — the official @RecklessBen channel RSS was read
+  directly; the newest entry is still the **Dec 12** *"About to go to court"* (already open PR #146).
+- **~Dec 11 BAM $1.7M demand letter / Minnesota non-compete re the Dakota Bricks (Sioux Falls)
+  owner** — sole source **The BAM Map** (partisan), no independent corroboration; the Dakota Bricks
+  rebrand is **open PR #144**. (Also declined by today's first pass.)
+- **Gormans' Salem state suit** (arbitration fight) — latest community coverage is ~Dec 1–2 (open
+  PR #139); nothing newer surfaced, and the state docket is not on CourtListener/PACER.
+
+**Reddit:** r/RecklessBen was **not reachable this pass** — `curl` to old.reddit.com / reddit.com
+`.json` endpoints returned an anti-bot HTML interstitial, and WebFetch refused both `reddit.com` and
+`old.reddit.com`. A `site:reddit.com/r/RecklessBen` WebSearch surfaced no December posts. Community
+signal was taken from **The BAM Map** and the channel RSS; the one added item was anchored to the
+**primary federal docket (CourtListener)** before recording.
+
+> **Verification (two-agent rule).** **Agent A (author)** read the federal docket directly off
+> **CourtListener (PACER/RECAP), docket 74856038** (desktop-UA `curl`; WebFetch 403s courtlistener),
+> and the **Dkt. #52 motion PDF** (`gov.uscourts.utd.167256.52.0.pdf`) via `pdftotext`, extracting
+> the stipulated-motion title, the joint movants, the Dec 17 extension request, the Dkt. #47 /
+> Nov 10 / Dec 10 recitals, the settlement-talks rationale, and counsel. **Agent B (independent
+> verifier subagent)**, given **only** the claims-as-written and the bare citation URLs,
+> **independently re-downloaded the same docket HTML and #52 PDF** and confirmed **verbatim**: the
+> caption / number / judges; the Dec 3 stipulated-motion title; the joint **BAM + "Anonymous
+> Non-Party Publisher of thebammap.com"** movants; the seven-day extension to **Dec 17** + pending
+> motions Dkt. #18/#23; the **settlement-discussions** language; and counsel **Dentons / Leonard
+> French / Eric Allen**. Both agents independently found **(a)** the **#53 order (Dec 4)** exists as
+> a docket line but has **no free copy** — its disposition is **unread** (hence Reported ⚠);
+> **(b) no docket entry after Dec 4, 2026**; and **(c)** the filing names the publisher **only** as
+> "the Anonymous Non-Party Publisher of thebammap.com" — **no PII**. **Follow-ups:** read the **#53
+> order** on PACER to confirm the stay was extended to Dec 17; watch the Dec 17 stay expiry and any
+> resolution of the unmasking motions; and (carried over) read the #53/#55/#56 and anti-SLAPP ruling
+> on a later pass.
