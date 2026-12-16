@@ -3102,3 +3102,73 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-16 update — news watcher pass
+
+**One genuinely new, dated, non-duplicate item** since the frontier of captured coverage. The merged
+`main` archive runs through **~Oct 16, 2026**; a stack of still-open watcher PRs (**#124–#148**)
+carries the unmerged frontier to **Dec 13, 2026** (BAM's discovery + extension motions in the main
+federal case, open PR #147) and the **Dec 3–4** Doe-suit stay extension (open PR #148). This pass
+looked only for developments **newer than Dec 13 and not already in an open PR** — the **Dec 14–16**
+window — and found **one**, read directly from the primary federal court record.
+
+**Dec 15, 2026 — BAM files its (provisional) opposition to the defendants' anti-SLAPP special
+motion.** In the removed federal case ***BAM Franchising Inc v. Schneider***, No.
+**2:26-cv-00593-DBB-CMR** (D. Utah; Judge David Barlow, Mag. Judge Cecilia M. Romero), the plaintiffs
+filed **ECF #57** — *"Plaintiffs' Provisional Memorandum in Opposition to Defendants' Special Motion
+for Expedited Relief and for Partial Dismissal (ECF 37) and Supplemental Memorandum (ECF No. 50)"*
+(27 pp., Dentons). It hit the **Dec 15 deadline** set by the Nov 30 order (ECF #54) and is styled
+**"provisional"** because BAM's **Dec 13 motion for limited expedited discovery (ECF #56)** and
+deadline extension (ECF #55) — the defendants reportedly refused to stipulate to the extension —
+remain pending; BAM reserves the right to supplement after discovery. Added as a `Dec 15, 2026`
+timeline row. **Both prior passes (open PRs #147, #148) explicitly flagged this response as "not yet
+docketed,"** so it is a genuine new frontier event, not a duplicate.
+
+- **CONFIRMED only as a court-record fact** (the filing happened, on the deadline); the memorandum's
+  factual assertions about Schneider and his videos are **BAM's adversarial contentions (ALLEGATION)**
+  — the mirror of the defendants' own anti-SLAPP arguments — and **nothing is adjudicated**. The court
+  **had not ruled** on #37, #56, or #55; the docket's last entry is **#57**.
+- **No-PII / neutrality:** the brief's declarations and exhibits (incl. an AFPD incident report and a
+  third-party FaceTime recording/transcript) are **catalogued by docket title only** — their contents,
+  which touch non-parties, are not reproduced.
+
+**Leads checked, nothing new to add (future, out of scope, or already owned by open PRs):**
+- **American Fork criminal preliminary hearing (Dec 16, 2026)** — that is *today* (this archive's
+  compile date); **no outcome is reported yet** (Fox 13 confirmed only the Dec 16 setting; the Dec 16
+  reschedule itself is open PR #119/#124). Watch for the outcome on a later pass.
+- **Doe-suit stay** (***BAM v. Does 1–10***, No. 2:26-cv-00895) — the docket's last entries are the
+  **Dec 3 stipulated stay-extension motion (#52) and Dec 4 order (#53)** already captured in open
+  PR #148; **nothing after Dec 4** surfaced on the CourtListener docket this pass.
+- **No new Reckless Ben video since Dec 12** — the official @RecklessBen channel RSS was read directly;
+  newest entry is still the Dec 12 *"About to go to court"* (`SG_WQ_ubMNg`, open PR #146).
+- **~Dec 11 BAM $1.7M letter / Dakota Bricks non-compete** — sole source The BAM Map (partisan),
+  uncorroborated; already declined by open PRs #147/#148. The Dakota Bricks rebrand is open PR #144.
+
+**Reddit:** r/RecklessBen was **not reachable** this pass — WebFetch refuses `reddit.com`/`old.reddit.com`,
+and a `site:reddit.com/r/RecklessBen` WebSearch surfaced no December posts. The one added item was
+anchored to the **primary federal docket** (CourtListener/RECAP), not community signal.
+
+> **Verification (two-agent rule).** **Agent A (author)** read the federal docket directly off
+> **CourtListener (PACER/RECAP), docket 73542292** (desktop-UA `curl`; WebFetch 403s courtlistener) and
+> the **ECF #57 memorandum PDF** (`gov.uscourts.utd.165286.57.0.pdf`, 27 pp.) via `pdftotext`. An
+> **independent verifier subagent (Agent B)**, given only the claims-as-written and the bare citation
+> URLs, **independently re-downloaded the same docket HTML and #57 PDF** and confirmed **verbatim**: the
+> caption / No. 2:26-cv-00593-DBB-CMR / Judges Barlow & Romero; the #57 title ("PLAINTIFFS' PROVISIONAL
+> MEMORANDUM IN OPPOSITION…"); the **"DATED December 15, 2026"** signature/CoS and the **12/15/2026**
+> docket-entry date; the **Dec 15 deadline** from the Nov 30 order (ECF #54, granting #53); the
+> **"provisional"** rationale and the **Dec 13 ECF #55 (extension) / #56 (discovery)** assignment
+> (footnote 1, verbatim, incl. "Defendants… refused" to stipulate); the **UPEPA / § 78B-25-101 et seq.**
+> basis of the #37 Special Motion; the Section-I argument heading *"UPEPA DOES NOT APPLY BECAUSE
+> DEFENDANTS' CAMPAIGN CONCERNS A PRIVATE DISPUTE, NOT A MATTER OF PUBLIC CONCERN"* and the
+> denied-or-deferred relief; and the attachment list (McNeff / Best / Stasey / Ghobrial declarations +
+> the AFPD Incident Report No. 26AF02066 and "Berk FaceTime Video and Transcript" exhibits). Agent B also
+> independently confirmed **#57 is the last docket entry** (no ruling on #37/#55/#56) and that **no
+> mainstream/independent outlet reports the filing**. Two wording caveats Agent B flagged (neither
+> requiring a downgrade): (a) CM/ECF indexes #37 under three motion events (Dismiss-Partial / Attorney
+> Fees / Expedite) while "Special Motion…" is the document's self-title — both accurate; (b) the full
+> phrase "Uniform Public Expression Protection Act" is not spelled out in the record, which uses only the
+> acronym "UPEPA" + the § 78B-25 citation (it is nonetheless the correct name of the uniform act Utah
+> codified). **Resolution:** the filing meets the two-agent-direct-read bar for **CONFIRMED** as a court
+> record; the brief's factual contentions stay **ALLEGATION** (one side's adversarial brief, unadjudicated).
+> **Follow-ups:** (a) the court's ruling on the Discovery Motion (#56) / extension (#55) and ultimately
+> the anti-SLAPP Special Motion (#37); (b) the outcome of the Dec 16 American Fork criminal hearing.
