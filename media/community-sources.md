@@ -3102,3 +3102,75 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-17 update — watcher pass
+
+Automated news-watcher pass (**2026-12-17**, evening). The merged `main` archive reaches
+**~Oct 16–21, 2026**; a large stack of still-open watcher PRs (**#124–#151**) carries the unmerged
+frontier to **Dec 15–16, 2026** — the $75,000 Mansell settlement terms (ECF #57-1, open PR #151),
+BAM's Dec 15 anti-SLAPP opposition (ECF #57, open PR #149), and the Dec 16 criminal-prelim strike /
+Dec 23 Webex status hearing (open PR #150). Two earlier passes ran today. This pass looked only for
+developments **newer than Dec 16 and not already in an open PR**, and found **one** — read directly
+from the primary federal court record.
+
+**New finding — `timeline.md` row `Dec 17, 2026`:** In the **separate** federal "John Doe" unmasking
+suit ***BAM Franchising, Inc. v. Does 1-10***, No. **2:26-cv-00895-DBB-DBP** (D. Utah; Judge David
+Barlow, Mag. Judge Dustin B. Pead), **BAM and "the Anonymous Non-Party Publisher of thebammap.com"
+(limited appearance) jointly filed** a **"Second Stipulated Motion for Extension of Temporary Stay of
+Proceedings"** (**Dkt. #54**) and a concurrent **Joint Status Report** (**Dkt. #55**) on **Dec 17,
+2026**, asking to extend the stay (entered Nov 10 at Dkt. #47; extended Dec 3–4 at Dkt. #52/#53) a
+further **28 days, through Jan 14, 2027**, on the same terms, because settlement talks "have continued
+… but have not yet reached a resolution." The proposed order (Dkt. #54-1) would grant the extension,
+hold the Publisher's pseudonym (Dkt. #18) and quash (Dkt. #23) motions in abeyance, and keep the
+Oct 16 order (Dkt. #29) + the seal on Dkt. #19/#22 in effect. A same-day **Order (#56)** appears on the
+docket but its text is **PACER-only** (unread) → the Jan 14, 2027 grant is recorded as the relief
+*sought / proposed*, **Reported ⚠**, not a confirmed signed grant. Distinct from the Dec 3–4 **first**
+stay extension (open PR #148). This is a continuation of the recorded Doe-suit stay/settlement posture,
+so it lands in `timeline.md` only (not a new community source).
+
+### Two-agent independent verification (CLAUDE.md rule)
+
+- **Agent A (author)** opened the live federal docket (**CourtListener docket 74856038**) via desktop-UA
+  `curl` (WebFetch 403s courtlistener) and read the three free RECAP PDFs — **#54** (motion), **#54-1**
+  (proposed order), **#55** (joint status report), `gov.uscourts.utd.167256.54.0/54.1/55.0.pdf` — via
+  `pdftotext`, confirming that **#56** (the signed order) is PACER-only (no free copy).
+- **Agent B (independent verifier subagent)**, given **only** the claims-as-written and the bare RECAP /
+  docket URLs (not A's notes), **re-downloaded the same three PDFs and the docket HTML itself** and
+  independently **confirmed every substantive claim verbatim**: the caption / No. 2:26-cv-00895-DBB-DBP /
+  Judges Barlow & Pead; the Dec 17 **"Second Stipulated Motion…"** title and joint BAM + "Anonymous
+  Non-Party Publisher of thebammap.com" movants; the **28-day / through-January-14-2027** relief on the
+  same terms; all three quoted settlement-discussion phrases incl. **"do not anticipate requesting any
+  further extension"**; the concurrent **#55** Joint Status Report; the **#54-1** proposed-order terms
+  (GRANTS; subpoenas under the Sep 30 order / Dkt. #6; #18 & #23 held in abeyance; Oct 16 order / Dkt.
+  #29 + seal on #19/#22 in effect; blank DATED line; Mag. Judge Pead signature line); that **#56** exists
+  as a Dec 17 docket line titled "Order on Motion for Extension of Time" with **no free CourtListener
+  copy (PACER-only)**; and that **no mainstream/independent outlet** reports the Dec 17 stay while
+  **The BAM Map's own Updates page tops out at Dec 16**.
+- **Precision note (adopted):** Agent B flagged that counsel on the Publisher's limited-appearance block
+  are **Leonard French (The Law Firm of Leonard J. French)** and **Eric Allen (Allen, Mitchell & Allen,
+  PLLC)** — French is **not** at Allen, Mitchell & Allen, and only French carries an "/s/" line. The
+  timeline row names no counsel firm, so no change was needed; this record states it correctly.
+- **PII check:** Agent B independently confirmed the three PDFs contain **no private PII** about
+  non-parties — only public attorneys/judges of record, firm business contacts, and the filing clerk;
+  the Publisher remains anonymous and defendants are "Does 1-10." Nothing redacted/reproduced beyond
+  public roles.
+- **Resolution:** both agents reached the terms independently from the **primary court record**, meeting
+  the two-agent-direct-read bar for **CONFIRMED** as to the filing of #54/#55; the **#56 order's
+  disposition stays Reported ⚠** (text not freely readable). **Cross-check #56 on PACER.**
+
+**Leads checked — deliberately NOT added:**
+- **Main case** (No. 2:26-cv-00593): the federal docket tops out at **#57 (Dec 15)** — no ruling on the
+  anti-SLAPP special motion (#37) or BAM's Dec 13 discovery/extension motions (#55/#56). Nothing after
+  Dec 15; the **$75,000 settlement terms** (ECF #57-1) and the **Dec 15 anti-SLAPP opposition** are
+  already open PRs #151 / #149.
+- **Dec 16 criminal-prelim strike / Dec 23 Webex status hearing** — already **open PR #150**.
+- **No new Reckless Ben video since Dec 12** (@RecklessBen RSS read directly — newest is still the
+  Dec 12 *"About to go to court"*, open PR #146).
+- **The BAM Map's Dec 16 items** (BAM's Dec 15 declarations said to conflict with its complaint;
+  Brandon Best "only person in the store that night"; the Dec 23 Webex setting) — partisan commentary /
+  already-recorded events, not a new adjudicated development.
+
+**Reddit:** r/RecklessBen was **not reachable** this pass — a desktop-UA `curl` to the `.json`
+endpoints returned an anti-bot interstitial and a `site:reddit.com/r/RecklessBen` WebSearch surfaced no
+Dec 17 posts. The one added item was anchored to the **primary federal docket** (CourtListener/RECAP),
+not community signal.
