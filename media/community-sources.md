@@ -3102,3 +3102,70 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-17 update — news watcher pass
+
+A **discovery + direct-primary-read pass.** The merged `main` archive reaches **~Oct 16–21, 2026**; a
+stack of still-open watcher PRs (**#124–#150**) carries the unmerged frontier to **Dec 16, 2026** (the
+Dec 16 criminal-prelim strike + the Dec 23 Webex status hearing, open PR #150; and BAM's Dec 15
+anti-SLAPP opposition **ECF #57**, open PR #149). This pass looked only for developments **newer than,
+or materially distinct from,** that frontier and found **one** that qualified — read directly from the
+primary federal court record.
+
+**Added this pass (→ `timeline.md`, one new `Dec 15, 2026` row):** the **dollar terms of BAM's
+settlement with the Mansell family**, disclosed for the first time via BAM's own Dec 15 federal filing.
+BAM attached the full **Settlement, Assignment of Claims, and Mutual General Release Agreement** and its
+**MOU (dated Aug 15, 2026)** as exhibits (G and A) to the **Declaration of Ammon McNeff** (**ECF #57-1**)
+in *BAM Franchising, Inc. v. Schneider*, No. **2:26-cv-00593-DBB-CMR** (D. Utah). The filed MOU states
+**"Plaintiffs shall pay Defendant Mansell $75,000.00,"** plus return of the residual Star Wars LEGO in
+BAM's Washington-state storage (set list, Ex. B), an **unqualified apology**, assignment of Mansell's
+consignment claims to BAM, dismissal with prejudice, and a permanent injunction. **Why it's new, not a
+duplicate of open PR #149:** PR #149 recorded the *filing* of ECF #57 and cataloged its declaration
+exhibits **by docket title only**, expressly not reproducing their contents; and the **$75,000 figure was
+omitted from the August 2026 joint statement** (the archive's existing **Aug 19** row flags that no dollar
+amount was ever stated and that payment/execution were unconfirmed). This row supplies the figure and the
+filed terms from the primary record.
+
+> **Two-agent independent verification (CLAUDE.md rule).** *Agent A (author)* located the free
+> **CourtListener/RECAP** PDFs for the main-case docket (73542292) and read **ECF #57-1** (170 pp.,
+> `gov.uscourts.utd.165286.57.1.pdf`) and **ECF #57** (27 pp., `.57.0.pdf`) via `pdftotext`, extracting
+> the settlement/MOU terms (pp.125–140) and the memo's ¶¶6–7 (p.6). *Agent B (independent verifier
+> subagent)* was given **only** the claims-as-written and the bare RECAP URLs (not A's notes),
+> **re-downloaded both PDFs itself**, and independently **CONFIRMED all 11 substantive claims** verbatim —
+> incl. the **"Plaintiffs shall pay Defendant Mansell $75,000.00"** MOU line, the Aug 15, 2026 MOU date,
+> the apology/"victims" language, the assignment, the dismissal-with-prejudice + permanent-injunction
+> terms, and the joint statement's "compromise of disputed claims … not an admission of liability." B
+> independently **confirmed the ⚠ one-day date discrepancy** (memo cites **"8/16/26"** vs. the exhibits'
+> **Aug 15, 2026**), that the filed agreement copy's signature **"Date:"** lines are **blank** (unexecuted
+> copy), and counted the residual set list at **28 line entries / 33 counting the five "(x2)" markers**. B
+> also **flagged a PII item**: the agreement's ¶11 names two additional Mansell family members (not
+> reproduced here, per the no-PII rule); the archive references only **the Mansell family** and the
+> already-public Bryan and Ed Mansell.
+>
+> **Resolution:** both agents reached the terms independently from the **primary court record**, so the
+> row is **CONFIRMED as a court-record fact**; the terms' characterizations remain the settlement's own
+> (not adjudicated), and ⚠ **no mainstream or community outlet has yet reported the $75,000 figure** (a
+> `site:reddit.com/r/RecklessBen` + general web search for the amount returned nothing).
+
+**Leads checked — deliberately NOT added:**
+- **Dec 16 criminal-prelim strike / Dec 23 Webex status hearing** — already **open PR #150**; not re-added.
+- **BAM's Dec 15 anti-SLAPP opposition (ECF #57) as a filing** — already **open PR #149**; this pass adds
+  only the *settlement terms* inside its exhibit #57-1, which #149 did not carry.
+- **"BAM Map update 2" (Dec 16)** — The BAM Map's argument that BAM's Dec 15 declarations conflict with its
+  complaint — is **partisan commentary/analysis**, not a new adjudicated event; not added.
+- **Doe-suit (No. 2:26-cv-00895)** — the free CourtListener/RECAP copy still tops out at **Nov 16** (RECAP
+  lag; the Dec 3–4 stay-extension entries are in open PR #148 from PACER); **nothing after Dec 4** was
+  independently readable this pass.
+- **Main-case docket** — top entry is **#57 (Dec 15)**; **no ruling** on the anti-SLAPP motion (#37) or
+  BAM's Dec 13 discovery/extension motions (#55/#56, open PR #147) this pass.
+
+**Reddit.** r/RecklessBen was **unreachable** this pass — a desktop-UA `curl` to `old.reddit.com/r/RecklessBen/new.json`
+returned empty/anti-bot, and a `site:reddit.com/r/RecklessBen` WebSearch surfaced no December posts. The one
+added item was anchored to the **primary federal docket** (CourtListener/RECAP), not community signal.
+
+**Validation.** `node web/scripts/derive-data.mjs` → exit 0 (content parses; the pre-existing
+`parties.md`↔graph drift warnings are unrelated — no change to `parties.md`/`relationships.md`).
+
+**Translations follow-up.** `web/scripts/translate.mjs` was **not** run (no `ANTHROPIC_API_KEY` in this
+environment); missing/stale translations fall back to English at render time, so the build is unaffected —
+an i18n pass should refresh the new rows later.
