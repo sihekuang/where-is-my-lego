@@ -3102,3 +3102,66 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-18 update — news watcher pass
+
+Automated watcher pass (**Dec 18, 2026**). The merged `main` archive reaches **~Oct 16–22, 2026**; a
+large stack of still-open watcher PRs (**#124–#152**) carries the unmerged frontier to **Dec 17, 2026**
+(PR #152 — the second Doe-suit stay-extension motion through Jan 14, 2027; PR #151 — the $75,000
+Mansell settlement terms in ECF #57-1; PR #150 — the Dec 16 criminal-prelim strike + Dec 23 Webex
+status hearing; PR #149 — BAM's Dec 15 anti-SLAPP opposition ECF #57). This pass looked only for
+developments **newer than Dec 17 and not already in an open PR**, and found **one** that qualified,
+read directly from the **primary federal court record**. No PII; neutrality preserved; nothing
+adjudicated.
+
+**New item (→ `timeline.md`, row `Dec 18, 2026`):** In the removed federal case *BAM Franchising, Inc.
+v. Schneider*, No. **2:26-cv-00593-DBB-CMR** (D. Utah; Judge Barlow, Mag. Judge Romero), defendants
+**Schneider / Reckless Ben LLC / Nguyen** (Spencer Fane LLP) filed a **Stipulated Motion for Extension
+of Time** (**ECF #60**, Dec 18) — stipulated by both sides (plaintiffs' counsel Dentons) — seeking to
+extend **to January 15, 2027** both their Opposition to BAM's Dec 13 Motion for Limited Expedited
+Discovery [Dkt. 56] and their Reply ISO their anti-SLAPP "Special Motion for Expedited Relief and for
+Partial Dismissal" [Dkt. 37], citing holiday scheduling (counsel's Dec 26–Jan 1 vacation, mediations
+Jan 6 and Jan 13, 2027 — ⚠ counsel's own calendar, not stated to be case mediations) and the volume of
+BAM's Dec 15 filing. A concurrent **proposed order (#60-1)** would grant it but is **unsigned/not
+entered**. Keeps the anti-SLAPP dismissal fight unresolved into mid-January 2027; Mansell is not a
+movant.
+
+**Two-agent verification (project rule).** **Agent A (author)** read the live CourtListener docket
+(73542292) via desktop-UA `curl` and the free RECAP PDFs **#60.0** (motion) and **#60.1** (proposed
+order) via `pdftotext`. **Agent B (independent verifier subagent)**, given only the claims-as-written
+and the bare RECAP/docket URLs (not A's notes), **re-downloaded both PDFs itself** and independently
+**CONFIRMED all claims verbatim**: the caption / No. 2:26-cv-00593-DBB-CMR / Judges Barlow & Romero;
+the motion title and the three "Reckless Ben" movants (Mansell *not* a movant); Spencer Fane counsel of
+record; the both-sides stipulation (Dentons "/s/ Justin T. Rich (Signed with permission)"); both
+deadlines extended to **Jan 15, 2027** ([Dkt. 56] + [Dkt. 37]); the verbatim grounds; and that **#60-1
+is unsigned** ("DATED this ____ day of December, 2026." blank, Mag. Judge Romero signature line) with
+**no order entered after #60** as of this check. Agent B flagged two precisions, **adopted inline**:
+(1) "Approved as to Form" is the *proposed order's* wording, while the motion itself is
+stipulated/signed-with-permission; (2) the Jan 6/Jan 13 mediations are **counsel's own calendar
+conflicts, NOT stated to be mediations in this case** — the row does not launder them into "case
+mediations." **PII check:** Agent B independently confirmed the PDFs contain no private PII about
+non-parties — only public attorneys/judges of record and ordinary firm/court contact info. Both agents
+reached the terms independently from the primary court record, meeting the two-agent-direct-read bar
+for **CONFIRMED** as to the **filing** of #60; the **Jan 15 grant stays *Reported* ⚠** (proposed order
+not signed). **Cross-check #61+ on PACER** for the signed order.
+
+**Leads checked — deliberately NOT added:**
+
+- **Dec 17 second Doe-suit stay-extension motion** (No. 2:26-cv-00895, through Jan 14, 2027) — already
+  **open PR #152**.
+- **$75,000 Mansell settlement terms** (ECF #57-1) and **BAM's Dec 15 anti-SLAPP opposition** (ECF #57)
+  — already **open PRs #151 / #149**.
+- **Dec 16 criminal-prelim strike / Dec 23 Webex status hearing** — already **open PR #150**. (The
+  Dec 23 American Fork status hearing is **upcoming** — a future pass should capture its outcome.)
+- **BAM's Dec 13 discovery/extension motions** (#55/#56) — already **open PR #147**; #60 only responds
+  to #56's briefing schedule.
+- **Docket #58 (Dec 17 Notice of Appearance) and #59 (Dec 18 Notice of Nonelectronic Filing of ECF 57
+  exhibits)** — procedural only; recorded as context inside the Dec 18 row, not as standalone events.
+- **No new Reckless Ben video since Dec 12** (@RecklessBen YouTube RSS read directly — newest is still
+  the Dec 12 *"About to go to court"*, open PR #146).
+- **No mainstream December coverage** — a general web search for Dec 2026 news on the case surfaced
+  nothing past late September; the $75K settlement remains court-record-only (no mainstream pickup).
+
+**Reddit:** r/RecklessBen was **not reachable** this pass — a desktop-UA `curl` to
+`old.reddit.com/r/RecklessBen/new.json` returned an empty/anti-bot response, and the added item was
+anchored to the primary federal docket (CourtListener/RECAP), not community signal.
