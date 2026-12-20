@@ -3102,3 +3102,85 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-20 update — news watcher pass
+
+**Frontier at this pass.** The merged `main` archive reaches **~Oct 16–24, 2026**; a large stack of
+still-open watcher PRs (**#124–#153**) carries the unmerged frontier to **Dec 18, 2026** — the most
+recent being **ECF #60** in the main federal case (defendants + BAM move to extend the anti-SLAPP /
+discovery briefing to Jan 15, 2027 — open PR #153) and the **Dec 17** second Doe-suit stay extension
+(open PR #152). This pass looked only for developments **newer than Dec 18 and not already in an open
+PR**, and found **one** that qualified.
+
+**Finding (Reported ⚠) — ~Dec 19, 2026: Jenn Dean reportedly rebrands her three Minnesota BAM stores
+as independent "Minnesota Bricks."** Franchise-fallout, business/competitive — **not** a court,
+criminal, or settlement development. Full detail and sourcing are in the new `timeline.md` row
+(`~Dec 19, 2026`); in brief: the owner whose **Sioux Falls, SD** store already went independent as
+**"Dakota Bricks"** on Dec 8 (CONFIRMED, open PR #144) reportedly took her **three Minnesota stores
+(Woodbury, Shakopee, Minnetonka)** independent as **"Minnesota Bricks,"** with a **Dec 19 "Block
+Party."** She aired her account — a franchise non-renewal, "all of our access from Minnesota was cut
+off," and a **$1.7M lawsuit threat** plus threats to their attorney/landlord ("*as of right now,
+they're just threats*") — on a **~26-min Dec 19 livestream on Reckless Ben's YouTube channel**.
+
+**Status & sourcing.**
+- The **rebrand** is **Reported ⚠**: sourced to **partisan / self-published channels only** — The BAM
+  Map (defense-aligned community tracker; cites MN SOS "Minnesota Bricks LLC" ~Dec 1, the BAM store
+  locator, and the stores' Facebook), Reckless Ben's own Dec 19 livestream, and the Deans' GoFundMe.
+  **No independent / mainstream outlet** covers "Minnesota Bricks" (unlike the Sioux Falls "Dakota
+  Bricks" rename, which had local-news coverage — open PR #144).
+- **But the public-record anchor verified.** The independent verifier queried the **Minnesota Secretary
+  of State** business registry directly and **confirmed** a foreign-LLC **"Minnesota Bricks LLC"**
+  (file no. **1694586200024**, home jurisdiction South Dakota, filed **Dec 1, 2026**, Active / In Good
+  Standing, registered agent **Jennica Dean**, principal place the Minnetonka store) and a same-day
+  **assumed name "Minnesota Bricks"** (file no. **1694630500021**). So the **filings are CONFIRMED**
+  (public record); only the **operational store switch** (the three stores actually reopening under the
+  new name + the Dec 19 "Block Party") rests on partisan/self-published accounts. The **four-store
+  footprint** (Minnetonka/Shakopee/Woodbury/Sioux Falls under Dean's ownership) is likewise CONFIRMED
+  via a **Dec 2025 BAM rewards press release** + matching store addresses.
+- The **$1.7M suit threat, the "access cut off," and the attorney/landlord threats** are the **Deans'
+  one-sided ALLEGATION** — no document shown, BAM's side absent; the $1.7M matches the Dec 11 BAM
+  letter Schneider described on Dec 12 (already flagged in a concurrent pass). The controversy tie is
+  the **Deans' own framing**, not independently established.
+- Independent (though party-aligned) corroboration: the Deans' **GoFundMe "Building Freedom Brick by
+  Brick"** (organizers Mattia Bartscher & Jennica Dean) states the couple built *"four locally owned
+  businesses across South Dakota and Minnesota,"* that they *"have been threatened with a $1.7 million
+  lawsuit,"* and that *"their former franchise is actively attempting to have them removed from their
+  current Sioux Falls location."*
+- **No-PII:** the Deans appear only in their **public role** as the stores' owners; no private detail.
+
+**Leads checked — deliberately NOT added:**
+- **Both federal dockets are fully captured by open PRs** and show nothing after the frontier. *Main
+  case* (No. 2:26-cv-00593, CourtListener docket 73542292) tops out at **two Dec 18 entries** (ECF #60
+  + context — open PR #153). *Doe suit* (No. 2:26-cv-00895, docket 74856038) tops out at **three Dec 17
+  entries** (open PR #152). Read directly via desktop-UA `curl` (WebFetch 403s CourtListener).
+- **Dec 18 items** — ECF #60 extension (open PR #153) and the Doe-suit second stay extension (open PR
+  #152) — already owned.
+- **The $1.7M BAM letter** as a standalone claim — already declined by prior passes (#147/#148,
+  partisan single-source) and raised by Schneider's Dec 12 video (open PR #146); recorded here only as
+  backdrop to the Deans' account, not re-asserted as fact.
+- **The BAM Map's own feed tops out at Dec 19**; no Dec 20 items.
+
+**Reddit:** r/RecklessBen was **not reachable this pass** — a desktop-UA `curl` to
+`old.reddit.com/r/RecklessBen/new.json` returned empty/anti-bot, and a `site:reddit.com/r/RecklessBen`
+WebSearch surfaced no December posts. The **@RecklessBen YouTube RSS returned HTTP 503** (Google
+anti-bot) both via WebFetch and curl this pass, so no new-video check was possible beyond The BAM
+Map's note of the Dec 19 livestream.
+
+> **Verification (two-agent rule).** Agent A (author) drafted the item from The BAM Map's Dec 19
+> update, the Deans' GoFundMe, the confirmed Dakota Bricks precursor (SiouxFalls.Business + KELOLAND),
+> and direct `curl` reads of both federal dockets. An **independent verifier subagent**, given only
+> the claims-as-written and the bare citation URLs, re-opened each source and ran its own searches;
+> it **independently confirmed** the neutral/official anchors — the **MN SOS "Minnesota Bricks LLC" +
+> assumed-name filings (Dec 1, 2026)**, queried against the state registry directly; the **four-store
+> footprint** (Dec 2025 BAM press release + matching addresses); and the **Dakota Bricks** Sioux Falls
+> rename (two local outlets) — while confirming that the **operational "Minnesota Bricks" switch, the
+> "access cut off," and the $1.7M threat rest solely on The BAM Map / the GoFundMe / the parties** (the
+> @RecklessBen YouTube RSS was HTTP 503, so the Dec 12/Dec 19 videos could not be opened
+> independently), and that no independent/mainstream outlet carries the Minnesota rebrand. A PII
+> caution — keep GoFundMe co-organizer **Mattia Bartscher** to that bare public role (no relationship
+> characterization) — was **adopted**. Both agents agree the Minnesota operational rebrand clears only
+> the **Reported ⚠** bar (partisan/self-published only; no independent mainstream outlet) — while the
+> MN SOS filings and the four-store footprint are separately **CONFIRMED** — and that the $1.7M / access / attorney-landlord-threat claims
+> are the Deans' **ALLEGATION**. **Follow-ups:** (a) an independent/mainstream outlet carrying the
+> Minnesota rebrand; (b) any BAM response; (c) the **Dec 23 American Fork Webex status hearing**
+> (open PR #150) outcome.
