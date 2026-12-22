@@ -3102,3 +3102,78 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-22 update — news watcher pass
+
+**Automated watcher pass (2026-12-22).** The merged `main` archive reaches ~Oct 16–24, 2026; a large
+stack of still-open watcher PRs (#124–#154) carries the unmerged frontier to **~Dec 19, 2026** (PR
+#154 — the Minnesota Bricks rebrand; PR #153 — the Dec 18 ECF #60 anti-SLAPP/discovery briefing
+extension; PR #152 — the Dec 17 second Doe-suit stay extension). This pass looked only for
+developments **newer than Dec 19 and not already in an open PR**, and found **one** that qualified —
+read directly from the **primary federal court record**. No PII; neutrality preserved; nothing
+adjudicated.
+
+**New finding — Dec 21, 2026 (federal docket, main case):** In ***BAM Franchising, Inc. v.
+Schneider***, No. **2:26-cv-00593-DBB-CMR** (D. Utah), the **plaintiffs filed ECF #63**, a **"Motion
+for Leave to File Overlength Motion to Hold Defendants in Civil Contempt, or Alternatively, for
+Order to Show Cause Re: Contempt for Non-Compliance with Preliminary Injunction"** (+ a "Request for
+Expedited Consideration"), seeking leave to file a ≤37-page contempt motion grounded in alleged
+"numerous, separate and material violations of the Court's 7/7/26 Preliminary Injunction (Dkt 21) …
+at multiple BAM franchise locations in different states," with "at least five separate videos"
+(the Tucson/Sarasota store takeovers and Schneider's Nov 10, 2026 "legal loophole" video) as
+principal evidence. The **underlying contempt motion is not yet filed** and the **proposed order
+(#63-1) is unsigned** — the court has not ruled. This is recorded in `timeline.md` as a `Dec 21,
+2026` row. Same-day context: **ECF #61** (signed order granting the Dec 18 #60 extension — anti-SLAPP
+Opposition/Reply now due **Jan 15, 2027**) and **ECF #62** (BAM video exhibits retained on a drive,
+not uploaded). **Status:** CONFIRMED as a court-record fact that these entries were filed/entered
+Dec 21, 2026; the **contempt contentions are BAM's ALLEGATION** (one-sided, unadjudicated).
+
+**Leads checked — deliberately NOT added (already in the repo / an open PR, or not newer than the
+frontier):**
+- **~Dec 19 Minnesota Bricks rebrand (Jenn Dean)** — already **open PR #154**.
+- **Dec 18 ECF #60 stipulated extension (→ Jan 15, 2027)** — already **open PR #153**; this pass
+  adds only the **Dec 21 signed order (ECF #61)** on it, as context inside the new Dec 21 row.
+- **Dec 17 second Doe-suit stay extension (→ Jan 14, 2027)** — already **open PR #152**. The Doe-suit
+  docket (No. 2:26-cv-00895, CourtListener 74856038) was re-read directly this pass and **tops out at
+  Dec 17 (#54/#55)** — nothing newer.
+- **$75,000 Mansell settlement terms (ECF #57-1); BAM's Dec 15 anti-SLAPP opposition (ECF #57)** —
+  already **open PRs #151 / #149**.
+- **Dec 16 criminal-prelim strike / Dec 23 Webex status hearing** — already **open PR #150**. ⚠ The
+  **Dec 23, 2026 American Fork status hearing is tomorrow** (as of this compile date) — a future pass
+  should capture its outcome.
+
+**Reddit / YouTube note:** r/RecklessBen was **unreachable this pass** — `old.reddit.com` 302'd and
+`www.reddit.com` returned HTTP 403 to a desktop-UA fetch, and a `site:reddit.com/r/RecklessBen`
+search surfaced nothing (the subreddit is not indexed by the available search engine). The
+**@RecklessBen YouTube RSS returned HTTP 503** (unavailable, as in the Dec 20 pass), so new videos
+could not be enumerated independently. **The BAM Map updates index** was read directly and tops out
+at **Dec 19** — it has **not** reported the Dec 21 filings. No independent/mainstream outlet (checked
+via WebSearch) reports the Dec 21 civil-contempt leave motion; it is **court-record-sourced only**
+this pass.
+
+**Two-agent independent verification (required by CLAUDE.md):**
+- **Agent A (author)** read the live **CourtListener** docket (73542292) and the free **RECAP** PDFs
+  **#63** (motion), **#63-1** (proposed order), and **#61** (extension order) — `gov.uscourts.utd.165286.63.0 / .63.1 / .61.0` — via desktop-UA `curl` + `pdftotext` (WebFetch/plain storage paths 403; the docket-HTML hrefs carry the correct `/recap/<dir>/<file>` path).
+- **Agent B (independent verifier subagent)**, given **only** the claims-as-written and the bare
+  docket/RECAP URLs (not A's notes), **re-fetched all four sources itself** and independently
+  **CONFIRMED all 8 claims verbatim**: the caption / No. 2:26-cv-00593-DBB-CMR / Judges Barlow &
+  Romero; the #63 title + "Request for Expedited Consideration"; the DUCivR 7-1(a)(7) / "27 additional
+  pages … 37 pages" leave request; the verbatim "Good Cause" paragraph; the "at least five separate
+  videos … Tucson and Sarasota … November 10, 2026 video … 'legal loophole'" evidence description +
+  "approximately two dozen screenshots" + "compensatory damages"; that **#63-1 is an unsigned proposed
+  order** (blank DATED line); that **the underlying contempt motion is not a separate docket entry and
+  #63 is unruled**; the **#61** order granting #60 with **Opposition/Reply due Jan 15, 2027**; and that
+  the docket **tops out at #63 (Dec 21, 2026)** with #61/#62/#63 all dated Dec 21.
+- **PII check:** Agent B independently confirmed **no private non-party PII** in the documents — only
+  public parties, Dentons attorneys (bar numbers + business email), a firm staffer who signed the
+  certificate of service, and clerk initials; no addresses/phone numbers/family details. Nothing
+  reproduced beyond public roles.
+- **Two precisions adopted:** (a) "Chief Magistrate Judge" for Romero is sourced from the **#61**
+  order (the #63 caption says plain "Magistrate Judge"); (b) the clerk's docket text + the #63-1
+  proposed-order title phrase it "Overlength Motion **for** Civil Contempt," while the #63 motion's own
+  title reads "…**to Hold Defendants in** Civil Contempt" — the same filing, no error.
+- **Resolution:** both agents reached the terms independently from the **primary court record**,
+  meeting the two-agent-direct-read bar for **CONFIRMED** as to the **filing** of #63 (and the entry of
+  #61/#62); the contempt motion's **substance stays ALLEGATION** (adversarial, unadjudicated), and the
+  leave motion is **unruled** / the contempt motion **not yet filed**. ⚠ **Cross-check the PACER
+  docket sheet** for any order on #63 and for the contempt motion once filed.
