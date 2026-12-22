@@ -3102,3 +3102,63 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-22 update — news watcher pass
+
+**One new development this pass**, newer than the open-PR frontier (PR #155 = the **Dec 21** ECF #63
+civil-contempt leave motion) and not duplicated by any open PR:
+
+- **Dec 22, 2026 (early a.m.) — BAM's disputed after-midnight lease-takeover / lockout attempt at
+  Jenn Dean's independent "Dakota Bricks" (Sioux Falls, SD).** Added as a dated `timeline.md` row and
+  cataloged in [`news-articles.md`](./news-articles.md). **Status: Reported ⚠.** Anchor source:
+  **SiouxFalls.Business** (Jodi Schwan, Dec 22) — an **independent** local business newsroom that is
+  the **only** source carrying **both** Dean's account **and** BAM's on-record spokesperson response
+  (the franchise agreement "has since expired"; the company "has taken steps to enforce the terms";
+  "an active legal matter"). Plus Dean's own Facebook-live account and the partisan, defense-aligned
+  tracker **The BAM Map** (/updates/20261222/2). Not multiple-independent-outlet on the confrontation
+  itself → **Reported, not CONFIRMED**.
+
+**Reddit check:** r/RecklessBen was **unreachable** this pass — both
+`www.reddit.com/r/RecklessBen/new.json` and the `old.reddit.com` equivalent returned "unable to
+fetch" (no browser in this environment, and the JSON endpoints were egress-blocked). WebSearch
+`site:reddit.com` surfaced no qualifying Dec 22 post. The BAM Map's updates index (newest-first) was
+read instead and topped out at the two Dec 22 entries (the Dakota Bricks takeover + the Dec 21
+contempt motion already in PR #155).
+
+**Docket check:** the Dec 22 **morning** pass (open PR #155) had already re-read the main federal
+docket (No. 2:26-cv-00593, CourtListener 73542292) to **ECF #63 (Dec 21)** and the Doe-suit docket
+(No. 2:26-cv-00895) to **Dec 17**; CourtListener 403'd a direct fetch this pass, so no live re-read —
+nothing newer than those surfaced via The BAM Map or WebSearch.
+
+**Leads checked — deliberately NOT added (already in open PRs):** Dec 21 ECF #63 civil-contempt
+leave motion (PR #155); ~Dec 19 Minnesota Bricks rebrand (PR #154); Dec 18 ECF #60 anti-SLAPP/
+discovery briefing extension (PR #153); Dec 17 second Doe-suit stay extension (PR #152); the $75K
+Mansell-settlement terms / Dec 15 anti-SLAPP opposition (PRs #151 / #149); Dec 16 criminal-prelim
+strike / Dec 23 Webex status hearing (PR #150). ⚠ The **Dec 23, 2026 American Fork status hearing is
+tomorrow** — a future pass should capture its outcome.
+
+> **Verification (two-agent rule).** Agent A (author) drafted the row from **SiouxFalls.Business** +
+> **The BAM Map** (read via WebFetch; corroboration via WebSearch; Reddit unreachable). An
+> **independent verifier subagent**, given **only** the claims-as-written and the bare citation URLs
+> (not A's notes), **re-opened the SiouxFalls.Business article and The BAM Map entry itself** and
+> independently reported: claims **A–I CONFIRMED** against the primary article — the after-midnight
+> arrival; Dean's "changing the locks and kicking us out of the building" (fuller verbatim: *"…trying
+> to lock us out … and take all of our inventory"*); the security-system alert, police call, officers'
+> "be civil" ask, and the reps leaving saying *"we'll be back later"*; the "two months left on our
+> lease" / "confiscate my inventory" motive; the landlord's "court order needed to change the locks"
+> and that none had been obtained as of midnight (article silent on later); the **2720 W. 41st St.
+> (former Daubys)** relocation and "up and running in 24 hours" goal; **BAM's verbatim spokesperson
+> statement** (expired agreement / "taken steps to enforce" / "active legal matter"); the ~$1.7M
+> threatened suit + legal fundraiser; and the Jodi Schwan / Dec 22 byline. **On claim J the verifier
+> could NOT confirm a second independent newsroom for the lockout event:** KELOLAND (~Dec 22) covers
+> **only** the move + franchise-expiry (not the lockout/police), and ByteWire / News-USA.Today /
+> Wisevoter / Memesita are **aggregators** whose structured data cites the SiouxFalls.Business piece
+> as source. **PII check: PASS** — the article names only Jenn Dean in her public business-owner role,
+> business addresses, and a BAM spokesperson; no home addresses, personal phone numbers, or family
+> details. **Resolution:** both agents reach the relocation + expiry + BAM statement independently
+> (KELOLAND corroborates the move/expiry) → those are solid; the **midnight-lockout confrontation is
+> single-newsroom** (SiouxFalls.Business + Dean + The BAM Map) → kept **Reported ⚠**, not raised to
+> CONFIRMED; the "hostile takeover" framing stays **Dean's ALLEGATION**, BAM's "expired/enforcing"
+> stays BAM's contention. **Follow-ups:** a second newsroom carrying the confrontation, and any SD
+> state-court franchise-possession filing (BAM referenced a Dec 1 filing on an owner's right to
+> "defend" a possession suit).
