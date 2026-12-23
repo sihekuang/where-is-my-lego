@@ -3102,3 +3102,78 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-23 update — news watcher pass
+
+**One genuinely new, dated, non-duplicate development.** Archive `main` runs through ~Oct 16–24,
+2026; a large stack of still-open watcher PRs (**#124–#156**) carries the unmerged frontier to
+**Dec 22, 2026** (PR #156 — the Dakota Bricks midnight-lockout; PR #155 — the Dec 21 ECF #63
+civil-contempt leave motion). This pass looked only for developments **newer than Dec 22 and not
+already in an open PR**, and found **one** that qualified — the **outcome of the Dec 23 criminal
+status hearing**, which multiple prior passes (PRs #150/#154/#155/#156) had explicitly flagged as
+"for a future pass to capture."
+
+**Dec 23, 2026 — American Fork (4th District) criminal case: Webex status hearing held; preliminary
+hearing reset to Jan 28, 2027 (Reported ⚠, single partisan docket tracker).** In *State of Utah v.
+Benjamin Paul Schneider* ("Reckless Ben"), Case No. **261401094** (Utah County; **stalking**, class
+A misd. + **targeted residential picketing**, class B misd.), the remote Webex status hearing set
+for **Dec 23, 2026, 8:30 a.m. MST** was held (minutes: ~8:34–8:37 a.m.); Schneider appeared remotely
+with defense counsel and the prosecutor, **the defense asked for a preliminary hearing, and the
+court set it for Thu., Jan 28, 2027, 1:30 p.m. MST, IN PERSON in Provo** (Courtroom 5B, 5th floor;
+docket line *"IN PERSON PRELIMINARY HEARING 01/28/2027"*). Added to
+[`../timeline.md`](../timeline.md) as **Reported ⚠**.
+
+| Item | URL | Note |
+|---|---|---|
+| **The BAM Map — Dec 23 entry (preliminary hearing reset)** (sole source) | https://thebammap.com/updates/20261223/2/ | ⚠ **Defense-aligned community docket tracker.** Quotes the court's **minutes + docket entry 84**; gives the Jan 28, 2027 1:30 p.m. MST / in-person / Courtroom 5B setting, the defense request, charges, the Mar 27, 2026 Information, and names **Judge Jared Eldridge** in the caption. **Opened directly** this pass (both A + B). |
+| **The BAM Map — Dec 23 entry (status-hearing notice)** | https://thebammap.com/updates/20261223/1/ | ⚠ Same tracker. Confirms the Dec 23, 2026 8:30 a.m. MST Webex status hearing ("will not take place at the courthouse"); notes a Dec 17 order (entry 82) granting Court TV / Law & Crime media coverage; notes a judge-name discrepancy between the Dec 15 notice and the calendar. |
+| The BAM Map — "Updates" index | https://thebammap.com/updates | ⚠ Partisan tracker; its two Dec 22 items (Dakota Bricks lockout; Dec 21 contempt-leave motion) are already in open PRs #156/#155 and are **not** re-added here. |
+
+- **Sourcing is single-source and party-aligned.** The Dec 23 hearing and the Jan 28, 2027 setting
+  rest **solely on The BAM Map** — a defense-aligned tracker reading the court minutes. **No
+  mainstream outlet** (KSL, ABC4, Deseret News, American Fork Citizen, Salt Lake Tribune, East Idaho
+  News) reports the Dec 23 outcome or the Jan 28 date (the hearing was the morning of this run);
+  the **Utah XChange docket, CourtListener and Reddit were not reachable** this pass. Kept **Reported
+  ⚠**, deliberately not raised to CONFIRMED.
+- **What is independently corroborated** (kept separate): the **stalking + targeted-residential-
+  picketing charge pair** is multi-outlet (KSL; East Idaho News); the **misdemeanor classes and the
+  Mar 27, 2026 Information date** rest on The BAM Map alone.
+- ⚠ **Judge discrepancy, unresolved:** the Dec 23 minutes caption names **Jared Eldridge**; the
+  archive's earlier (KSL-sourced) coverage named **Thomas Low**. The Dec 23 sources do **not** name
+  the earlier judge and give **no reason** for any change — the presiding judge is left unsettled,
+  attributed exactly to its source. **Cross-check Utah XChange (Case No. 261401094).**
+
+**Leads checked, nothing new to add (already owned by open PRs, or out of scope):**
+- **Dec 22 Dakota Bricks midnight lockout (Sioux Falls)** → open PR #156. **Dec 21 ECF #63
+  civil-contempt leave motion** → open PR #155. **~Dec 19 Minnesota Bricks rebrand** → open PR #154.
+  **Dec 18 ECF #60 anti-SLAPP/discovery extension (→ Jan 15, 2027)** → PR #153. **Dec 17 second
+  Doe-suit stay extension (→ Jan 14, 2027)** → PR #152. **$75K Mansell-settlement terms (#57-1) /
+  Dec 15 anti-SLAPP opposition (#57)** → PRs #151/#149. **Dec 16 criminal-prelim strike / Dec 23
+  hearing setting** → PR #150 (this pass adds only the **outcome** of that hearing).
+- **Federal dockets:** CourtListener (main case 73542292; Doe suit 74856038) egress-blocked / not
+  re-read this pass; The BAM Map's own index shows no new federal docket entry after the Dec 21
+  (ECF #63) / Dec 17 (Doe-suit) frontier already in open PRs.
+
+**Reddit:** r/RecklessBen not reachable this pass (both `www.reddit.com` and `old.reddit.com` JSON
+endpoints egress-blocked; no browser in this environment; a `site:reddit.com/r/RecklessBen`
+WebSearch surfaced no December posts). Leads gathered via The BAM Map + WebSearch only.
+
+> **Verification (two-agent rule).** Agent A (author) read The BAM Map's Dec 23 detail pages (/2/
+> and /1/) and index directly via WebFetch, with WebSearch for mainstream corroboration. An
+> **independent verifier subagent** (Agent B), given **only** the claims-as-written and the bare
+> citation URLs (not A's notes), **re-opened all three BAM Map pages directly** and independently
+> **CONFIRMED claims A–D, F, and G**: the Dec 23 8:30 a.m. MST Webex status hearing and case
+> caption/number/court; the defense's request; the Jan 28, 2027 1:30 p.m. MST in-person / Courtroom
+> 5B setting + the verbatim *"IN PERSON PRELIMINARY HEARING 01/28/2027"* docket line; the charges +
+> Mar 27, 2026 Information; the minutes/entry-84 (and entry-82 media-coverage) sourcing; and that
+> **no mainstream/independent outlet** reports the Dec 23 outcome or Jan 28 date (Case No. 261401094
+> does not surface in any mainstream source). Agent B flagged **one caution, adopted**: the name
+> **Thomas Low** is **not** in the Dec 23 pages (they decline to name the earlier judge) — so it is
+> attributed strictly to the archive's prior KSL-sourced coverage, with the ⚠ discrepancy marker.
+> Agent B confirmed Utah XChange was registration-gated / not independently reachable and that the
+> development therefore rests on a **single secondary tracker** → both agents agree it clears only
+> the **Reported ⚠** bar, not CONFIRMED. **PII: PASS** — individuals appear only in public roles; no
+> home addresses, personal phone numbers, or family details (the Webex link on /1/ is a public,
+> court-hosted access URL, not PII). **Follow-ups:** watch for (a) a Utah XChange / PACER read or an
+> independent outlet corroborating the Dec 23 hearing and Jan 28 setting; (b) the presiding-judge
+> question (Eldridge vs. Low); (c) the Jan 28, 2027 preliminary hearing itself.
