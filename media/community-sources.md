@@ -3102,3 +3102,79 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-24 update — news-watcher pass
+
+Automated news-watcher pass (**2026-12-24**, fired ~00:08 UTC). The merged `main` archive reaches
+**~Oct 16–24, 2026**; a large stack of still-open watcher PRs (**#124–#157**) carries the unmerged
+frontier to **Dec 23, 2026** (PR #157 — the Dec 23 American Fork criminal status hearing /
+Jan 28, 2027 reset; PR #155 — the Dec 21 ECF #63 civil-contempt *leave* motion; PR #156 — the Dec 22
+Dakota Bricks lockout). This pass looked only for developments **newer than Dec 23 and not already in
+an open PR**, and found **one** that qualified — read directly from the **primary federal court
+record**. No PII; neutrality preserved; nothing adjudicated.
+
+**Finding (CONFIRMED as a court-record fact; contempt contentions ALLEGATION):** In the removed
+federal case ***BAM Franchising, Inc. v. Schneider***, No. **2:26-cv-00593-DBB-CMR** (D. Utah; Judge
+**David Barlow**, Chief Mag. Judge **Cecilia M. Romero**), the contempt filing that PR #155 recorded
+as merely *set up* (the Dec 21 **ECF #63** motion for leave, then unruled, with the underlying
+contempt motion "not yet a separate docket entry") was **completed in two steps**: **ECF #64 (Dec 22,
+2026)** — Chief Mag. Judge Romero's **order granting leave** to file the overlength (up to **37-page**)
+contempt motion; and **ECF #65 (Dec 23, 2026)** — BAM's actual **"Motion to Hold Defendants in Civil
+Contempt, or Alternatively, for Order to Show Cause Re: Contempt for Non-Compliance with Preliminary
+Injunction"** (REDACTED VERSION, 37 pp., under **18 U.S.C. § 401**; counsel Dentons Durham Jones
+Pinegar), with Exhibits A–D (A = the Jul 7 PI order; B = Decl. of Matthew McNeff; C = Decl. of
+M. Jeven Stasey; D = Decl. of Ammon McNeff, *under seal*). It targets the **"Schneider Group"**
+(Schneider / Reckless Ben LLC / Nguyen — **not Mansell**) over the alleged Tucson/Sarasota store
+takeovers and the 11/10/26 "legal loophole" video; it asks the court to hold them in **civil contempt**
+and award **compensatory damages + attorneys' fees**, or alternatively to issue an **OSC**, plus an
+**expedited evidentiary hearing**. Same-day administrative entries **#66** (leave to seal), **#67**
+(the sealed version of #65), and **#68** (notice of nonelectronic filing of exhibits) round out the
+docket. **The court has NOT ruled**; the docket's last entry is **#68 (Dec 23, 2026)** — nothing dated
+Dec 24. See the new `Dec 22–23, 2026` row in [`timeline.md`](../timeline.md).
+
+**Two-agent independent verification (required by CLAUDE.md):**
+- **Agent A (author)** read the live **CourtListener** docket (73542292) and the RECAP PDFs
+  **#64** (order) and **#65** (37-page motion) directly — `gov.uscourts.utd.165286.64.0` / `.65.0` —
+  plus WebSearch for mainstream corroboration.
+- **Agent B (independent verifier subagent)**, given **only** the claims-as-written and the bare
+  docket/RECAP URLs (not A's notes), **re-fetched the order PDF, the 37-page motion PDF, and the
+  docket HTML itself** and independently **CONFIRMED all 8 claims** verbatim: the No.
+  2:26-cv-00593-DBB-CMR caption / Judges Barlow & Romero; #64's "ORDER GRANTING… OVERLENGTH MOTION FOR
+  CIVIL CONTEMPT" / "not to exceed 37 pages" / "DATED this 22 December 2026" / Chief-Mag.-Judge-Romero
+  signature; #65's title / "[REDACTED VERSION]" / "Filed 12/23/26" / 37 pages / "18 U.S.C. § 401" /
+  Dentons counsel block; the "Schneider Group" definition excluding Mansell; the Tucson/Sarasota
+  "entered and remained… replaced Bricks and Minifigs signage with 'Reckless Bricks'…" language and
+  the 11/10/26 "legal loophole" admission; the verbatim relief request + "expedited evidentiary
+  hearing"; the Exhibit A–D titles; the #66/#67/#68 Dec 23 entries; and that **#65 is the motion as
+  filed, the court has not ruled, and #68 (Dec 23) is the last entry with nothing dated Dec 24.**
+- **Calibration adopted from B:** the **procedural facts** (what/when/who/docket numbers/exhibit
+  titles/page limit) are **CONFIRMED by court records**; the motion's **substance** (that the
+  defendants "violated the PI," the "legal loophole" framing, etc.) is **accurately quoted but is
+  BAM's ALLEGATION** — labeled as the plaintiff's one-sided contention, not adjudicated fact (no
+  contempt finding exists). **No independent outlet corroborates**, so the CONFIRMED standard is met
+  for the *existence and contents of the filings* (court record), not for any characterization beyond
+  them.
+- **PII check: PASS** — only public parties, Dentons attorneys (bar numbers + business email), and
+  clerk initials appear; no home addresses, personal phone numbers, or family details. The sealed
+  Ammon McNeff declaration (#65 Ex. D / the #67 sealed version) is **not** opened or quoted.
+
+**Leads checked — deliberately NOT added (already in open PRs / out of scope this pass):**
+- **Dec 23** American Fork criminal status hearing → Jan 28, 2027 reset — open PR #157.
+- **Dec 22** Dakota Bricks (Sioux Falls) after-midnight lockout — open PR #156.
+- **Dec 21** ECF #63 civil-contempt *leave* motion — open PR #155 (this pass adds only its Dec 22
+  **grant** (#64) and the Dec 23 **filed** contempt motion (#65), both newer).
+- **~Dec 19** Minnesota Bricks rebrand — PR #154. **Dec 18** ECF #60 extension — PR #153.
+  **Dec 17** second Doe-suit stay extension — PR #152. **Dec 15** $75K Mansell-settlement terms
+  (#57-1) / anti-SLAPP opposition (#57) — PRs #151 / #149.
+- **Doe suit** (No. 2:26-cv-00895, CourtListener 74856038): re-read directly this pass; the RECAP
+  mirror tops out ~mid-Nov (the Dec 17 stay extension in PR #152 is community-sourced and not yet on
+  RECAP), and **no Dec 23–24 entry** surfaced.
+- **The BAM Map** updates index: tops out at the **Dec 23** *criminal*-hearing items (already in PR
+  #157); it does **not** yet list the Dec 22–23 federal #64/#65 entries.
+- **Mainstream news:** none covers the Dec 22–23 contempt motion (searches surfaced only
+  through ~Sep 2026). **Reddit (r/RecklessBen):** unreachable — both `www` and `old` reddit JSON
+  endpoints return an HTML challenge page, no browser in this environment.
+
+⚠ **Process note (not a content finding):** a large backlog of watcher PRs (**#124–#157**) remains
+**open/unmerged** against `main`; the archive's `main` frontier is still ~Oct. A consolidation/merge
+pass (as was done at commits `11104e6` / `9621c04` for #112–#122) is overdue.
