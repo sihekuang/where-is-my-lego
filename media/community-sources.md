@@ -3102,3 +3102,104 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-25 update — news watcher pass
+
+**One genuinely new, dated, non-duplicate item.** The merged `main` archive runs through
+~**Oct 2026**; a large stack of still-open watcher PRs (**#124–#158**) carries the unmerged frontier
+to **Dec 23, 2026** (PR #158 — the Dec 22–23 ECF #64/#65 civil-contempt motion; PR #157 — the Dec 23
+American Fork criminal status hearing / Jan 28, 2027 reset; PR #156 — the Dec 22 "Dakota Bricks"
+lockout). Those are **not** re-touched here. This pass looked only for developments **newer than
+Dec 23 and not already in an open PR**, and found one — a **community legal analysis**, not a court
+action. Recorded here (community catalog), **not** as a timeline event, because the court filing it
+analyzes is the **Dec 15, 2026** opposition brief already handled in open PRs #149/#151, and no new
+docket event occurred.
+
+**Dec 24, 2026 — a defense-aligned community tracker alleges BAM's Dec 15 opposition filing publicly
+disclosed unredacted personal information, in apparent conflict with Fed. R. Civ. P. 5.2 and the
+July 7 preliminary injunction.** The community tracker **The BAM Map** (thebammap.com — a
+defense-aligned site that is itself the *target* of BAM's separate "John Doe" unmasking suit, No.
+2:26-cv-00895) published a **Dec 24, 2026** analysis contending that **Bricks & Minifigs' Dec 15,
+2026 opposition brief** (**ECF #57**, with supporting declarations/exhibits **#57-1 / #57-2**) in the
+removed federal case ***BAM Franchising, Inc. v. Schneider***, No. **2:26-cv-00593** (D. Utah;
+Judge **David Barlow**, Chief Mag. Judge **Cecilia M. Romero**) **publicly disclosed unredacted
+personal identifiers** for several parties and non-parties — by category: **home addresses and cell
+numbers, a full date of birth, and an identification-document image plus a license number**. The
+analysis argues this is in apparent conflict with **Fed. R. Civ. P. 5.2** (which generally limits a
+public filing to a birth *year*), the District of Utah's local redaction rule, and the **July 7,
+2026 preliminary injunction** (ECF #21) — while correctly noting that injunction **binds the
+defendants, not BAM**. It says it verified the items against the court's own **public** copy (read
+~Dec 23, 2026) and additionally cites a community YouTube video ("The BBQ Counselor," ~Dec 23, 2026)
+for the identification-document item. The tracker expressly states **"No judge has ruled, and BAM has
+not been heard,"** flags that **no corrected or sealed copy had appeared on the docket as of ~Dec 24**
+(BAM's Dec 23 sealing motion, ECF #66, concerns **business figures**, not these identifiers), and
+frames the disclosure as **possibly an inadvertent error**, presuming lawful conduct by everyone
+named.
+
+- **Status: Reported ⚠ (single-community-sourced; ALLEGATION as to the merits).** The *existence,
+  date, contents, stated sourcing, and self-limiting caveats* of the Dec 24 analysis are solidly
+  confirmed (see verification below). But the underlying contention — that the filing improperly
+  over-disclosed personal data in violation of Rule 5.2 / the PI — is a **contested, partisan
+  contention**: **no judge has ruled, BAM has not been heard, and there is zero
+  independent-newsroom corroboration.** The sole carriers are the partisan tracker + a community
+  YouTube video.
+- **⚠ No-PII handling (archive golden rule #3).** This archive **reproduces none** of the alleged
+  personal data — no addresses, phone numbers, date of birth, or identification numbers — and neither
+  agent opened the PII-bearing court exhibits to "verify" the data itself. Affected individuals appear
+  here only by **public role** (co-plaintiffs, a former franchisee, the collector, the defendant, a
+  company officer, and unnamed former store employees). The development is recorded as a **litigation-
+  conduct / redaction-and-sealing dispute** — notable in part because **over-disclosure/"doxxing" is a
+  theme contested on all sides of this case** — not as a vehicle for any personal data.
+- **Procedural anchor (independently checked by Agent A this pass).** The federal docket's latest
+  entry is **#69 (Dec 23, 2026)** — the exhibits to the Dec 22–23 contempt motion — with **nothing
+  dated Dec 24 or 25**, and **no corrective/sealing entry addressing these identifiers**; **ECF #57**
+  is the **Dec 15, 2026** opposition brief. Read directly off **PacerMonitor** (case 65408971) by
+  Agent A this pass. (Agent B's trackers — Justia, CourtListener — returned HTTP 403, so Agent B could
+  not re-confirm the docket; the case's existence as No. 2:26-cv-00593, D. Utah, removed Jun 26, 2026,
+  *is* independently corroborable.) Cross-check the **PACER docket sheet (D. Utah)**.
+
+> **Verification (two-agent rule, required by CLAUDE.md).** **Agent A (author)** drafted the item
+> from The BAM Map's Dec 24 update (`thebammap.com/updates/20261224/1`) and anchored the docket
+> posture against **PacerMonitor** (latest entry #69, Dec 23; nothing Dec 24/25; #57 = Dec 15). An
+> **independent verifier subagent (Agent B)**, given only the claims-as-written and the bare source
+> URL — and explicitly barred from reproducing any PII or opening the PII-bearing exhibits —
+> **re-opened The BAM Map's Dec 24 entry itself** and independently **CONFIRMED** that: the tracker
+> published a Dec 24, 2026 analysis making exactly this contention about ECF #57/#57-1/#57-2; the
+> alleged **categories** match (addresses/phone numbers, a full DOB on several pages, an ID-document
+> image + a license number); it invokes **Rule 5.2**, the D. Utah local redaction rule, and the
+> **July 7 PI (ECF #21)**, noting the PI binds the defendants not BAM; its stated sourcing is its own
+> read of the **public** docket copy (~Dec 23) **plus** the "BBQ Counselor" YouTube video; and it
+> states **"No judge has ruled, and BAM has not been heard,"** with **no corrected/sealed copy as of
+> ~Dec 24.** Agent B then ran independent searches across KSL, ABC4, Salt Lake Tribune, Techdirt,
+> Kotaku, Dexerto and Brick Fanatics and found **no independent-newsroom corroboration** of the Dec 24
+> redaction story (indexed mainstream coverage still tops out ~late July 2026). Agent B could **not**
+> re-confirm the docket entries (Justia/CourtListener 403'd; the procedural anchor rests on Agent A's
+> PacerMonitor read). **Both agents agree** the item clears only the **Reported ⚠** bar — partisan,
+> single-community-sourced, unadjudicated — and that **no personal data** should be reproduced.
+> **Follow-ups to watch:** (a) any docket entry on CourtListener/PACER (No. 2:26-cv-00593) correcting
+> or sealing ECF #57, or a motion to strike/seal from any party; (b) any independent or mainstream
+> outlet carrying the redaction issue; (c) whether the court addresses it at the contempt hearing.
+
+**Leads checked — deliberately NOT added (already owned by open PRs, out of scope, or stale):**
+- **Dec 22–23 ECF #64/#65 civil-contempt motion** → open PR #158 (this pass confirmed docket entry
+  **#69**, Dec 23 — the contempt-motion *exhibits* — is a same-day administrative companion to the #65
+  motion already in PR #158, not a separate new development). **Dec 23 American Fork criminal status
+  hearing / Jan 28, 2027 reset** → open PR #157. **Dec 22 "Dakota Bricks" (Sioux Falls) lockout** →
+  open PR #156. **Dec 21 ECF #63 contempt *leave* motion** → open PR #155. **~Dec 19 "Minnesota
+  Bricks" rebrand (Jenn Dean)** → open PR #154. **Dec 18 ECF #60 briefing extension** → open PR #153.
+  **Dec 17 Doe-suit stay extension** → open PR #152. **Dec 15 $75K Mansell settlement terms (ECF
+  #57-1) / anti-SLAPP opposition (ECF #57)** → open PRs #151 / #149.
+- **Federal docket** (No. 2:26-cv-00593, PacerMonitor 65408971): re-read this pass; **latest entry
+  #69, Dec 23, 2026 — nothing dated Dec 24/25.** **Doe suit** (No. 2:26-cv-00895): no new entry
+  surfaced.
+- **Mainstream outlets** (KSL, ABC4, Salt Lake Tribune, Techdirt, Dexerto, Kotaku, Brick Fanatics):
+  no new case coverage dated Dec 24–25; indexed mainstream coverage still tops out mid-2026.
+
+**Reddit:** r/RecklessBen was **not reachable this pass** — WebFetch to both `www.reddit.com` and
+`old.reddit.com` JSON endpoints failed (egress/host-not-allowed; no browser in this environment), and
+a `site:reddit.com/r/RecklessBen` WebSearch surfaced no subreddit posts. Leads were gathered via
+WebSearch + The BAM Map + the federal docket (PacerMonitor) only.
+
+⚠ **Process note (not a content finding):** a large backlog of watcher PRs (**#124–#158**) remains
+**open/unmerged**; the archive's `main` frontier is still ~Oct 2026. A consolidation/merge pass (as at
+commits `11104e6` / `9621c04` for #112–#122) is overdue.
