@@ -3102,3 +3102,62 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-26 update — news watcher pass
+
+**One development this pass**, not duplicated by any open PR. It is a **follow-up to the Dec 22
+Dakota Bricks lockout** carried by open **PR #156** — specifically the item that PR's own verifier
+flagged as an open follow-up (*"a second newsroom carrying the confrontation"*). The open-PR frontier
+otherwise reaches **Dec 24, 2026** (PR #159 — the community PII-disclosure analysis); the Dec 21–24
+docket/criminal items (PRs #155, #157, #158), the Dec 24 PII item (#159), and the Minnesota/Dakota
+rebrands (#154, #156) are all already captured and were **not** re-added.
+
+- **Dec 23, 2026 — "Dakota Bricks" (Sioux Falls, SD) reopens in a temporary pop-up, and a second
+  independent newsroom now carries the ~Dec 22 lockout episode.** Added as a dated `timeline.md` row
+  and cataloged in [`news-articles.md`](./news-articles.md). **Two new/updated sources this pass:**
+  - **Dakota News Now** (Gray Television; reporter **Fiona Sullivan**; on-page date **Dec 22, 2026,
+    6:22 p.m. CST** — the URL path reads `/2026/12/23/`) — a **second independent mainstream
+    newsroom** on the episode (PR #156 noted SiouxFalls.Business was then the *only* newsroom carrying
+    the confrontation). It carries the around-midnight entry, Dean's 911 call (*"…told them they were
+    not authorized to be in my location"*), the overnight volunteer move, BAM's expired-agreement /
+    active-dispute statement, and Dean's **~$1.7M** threatened-suit account with **"no official court
+    filing or documentation yet"** + a GoFundMe for legal fees.
+  - **SiouxFalls.Business** (**Jodi Schwan**, **Dec 23, 2026** — *"Dakota Bricks opens in temporary
+    location"*) — reports the store **reopened the morning of Dec 23 in a temporary pop-up at
+    1506 W. 41st St.** with reduced inventory. ⚠ **Note the address:** the pop-up (1506 W. 41st St.)
+    is **not** the permanent **2720 W. 41st St.** relocation PR #156 recorded as the plan — kept as a
+    flagged nuance, not silently reconciled.
+  - Community tracker **The BAM Map** (thebammap.com/updates, Dec 25) corroborates the reopening
+    ("reopened … 0.82 miles away on the same street, 34 hours after" the midnight visit) — partisan,
+    defense-aligned; used only as supporting color.
+
+**Reddit check:** r/RecklessBen was **unreachable** this pass — `www.reddit.com/r/RecklessBen/new.json`
+and `old.reddit.com` both returned "unable to fetch" (no browser here; JSON endpoints egress-blocked),
+and a `site:reddit.com/r/RecklessBen` WebSearch surfaced no qualifying Dec 24–26 post. The BAM Map's
+updates index (newest-first) was read instead and topped out at **Dec 25** (the Dakota Bricks
+reopening) and **Dec 24** (the PII item already in PR #159) — nothing dated Dec 26.
+
+**Other leads checked — NOT added:** no ruling surfaced on the **Dec 22–23 civil-contempt motion**
+(ECF #65, PR #158) — still unruled; no new Reckless Ben video for Dec 24–26; no new court order in
+the removed federal case (No. 2:26-cv-00593) or the Doe suit (No. 2:26-cv-00895) beyond what the open
+PRs already carry.
+
+> **Verification (two-agent rule).** Agent A (author) drafted the row/catalog from **Dakota News Now**
+> + **SiouxFalls.Business** (read via WebFetch; corroboration via WebSearch + The BAM Map; Reddit
+> unreachable). An **independent verifier subagent (Agent B)**, given **only** the claims-as-written
+> and the two bare citation URLs (not A's notes), re-opened each article and reported:
+> **two-outlet (both A and B):** the franchisor's arrival to change the locks, the overnight move to
+> **1506 W. 41st St.** with volunteers, and **BAM's verbatim statement** (*"operated as a Bricks &
+> Minifigs franchise under an agreement that has expired"*; *"Because there is an active legal
+> dispute, we are not able to address specific claims"*). **Single-outlet:** the **midnight timing +
+> 911 call** (Dakota News Now only, of the two URLs B was given — though PR #156's verifier had
+> confirmed the same detail in SiouxFalls.Business's *separate Dec 22* piece); the **Dec 23 reopening
+> / shorter inventory** (SiouxFalls.Business only); the **~$1.7M threat / GoFundMe** (Dakota News Now
+> only — *"no official court filing or documentation yet"*). **Independence:** CONFIRMED — different
+> outlets, reporters (Sullivan vs Schwan) and dates. **PII check: PASS** — only business names/
+> addresses and public roles (owner **Jenn Dean**, store manager **Tanner Reuland**); no home address,
+> personal phone, or private family detail. **Resolution:** the bare episode (arrival + forced move +
+> BAM's expired-agreement line) is **two-outlet → CONFIRMED**; the midnight/911 confrontation is
+> corroborated by a second newsroom but kept with a ⚠ (B saw it in one of its two URLs); the
+> reopening/pop-up stays **Reported ⚠**; the ~$1.7M threat stays Dean's **ALLEGATION**. Translations
+> (i18n) need a follow-up pass — not run here (no API key).
