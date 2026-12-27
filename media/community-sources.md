@@ -3102,3 +3102,117 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2026-12-27 update — news watcher pass
+
+Automated news-watcher pass (**2026-12-27**, fired ~09:08 UTC). The merged `main` archive reaches
+**~Oct 2026**; a large stack of still-open watcher PRs (**#124–#160**) carries the unmerged frontier
+to **Dec 26, 2026** (PR #160 — the Dec 23 Dakota Bricks reopening + Dakota News Now as a 2nd
+newsroom; PR #159 — the Dec 24 PII/redaction analysis; PR #158 — the Dec 22–23 ECF #64/#65
+civil-contempt motion; PR #157 — the Dec 23 criminal status hearing / Jan 28, 2027 reset; PR #156 —
+the Dec 22 Dakota Bricks lockout). This pass looked only for developments **newer than Dec 24 and not
+already in `main` or an open PR**, and found **one modest item** that qualified. No PII; neutrality
+preserved; nothing adjudicated.
+
+**This pass adds a single catalog row** to `media/news-articles.md` + this dated section. **No
+timeline row is added** — the item is a **third newsroom + one new sub-fact** about the *already-
+captured* (in open PRs #156/#160) Dec 22–23 Dakota Bricks episode, so adding a 4th near-duplicate Dec
+row off `main` would only collide at consolidation. The new sub-fact should instead be **folded into
+the existing Dec 22/23 rows (PR #156/#160) at the next consolidation** (see the ⚠ note below).
+
+### The item — Sioux Falls Argus Leader becomes a third independent newsroom on the Dec 22 Dakota Bricks episode, adding a landlord-threat wrinkle
+
+- **Status: CONFIRMED** that the Argus Leader published the piece and that it is a **third independent
+  newsroom** (strengthening the bare Dec 22 episode toward multi-outlet); the new **"Dauby's landlord
+  threatened → relocation plan fell through"** sub-fact is **Reported ⚠ / ALLEGATION** (single-sourced
+  to the Argus Leader, attributed to owner Jenn Dean).
+- The **Sioux Falls Argus Leader** (Gannett / USA Today Network; byline **Vanessa Carlson Bender**,
+  **Dec 22, 2026**) — *"Dakota Bricks announces pop-up in temporary spot amid Bricks & Minifigs
+  lawsuit"* — is a **third** independent newsroom on the Dec 22 episode, distinct from
+  **SiouxFalls.Business** (Jodi Schwan, in PR #156) and **Dakota News Now** (Fiona Sullivan, in PR
+  #160).
+- **New sub-fact (not in any open PR):** per owner **Jenn Dean**, the planned temporary relocation to
+  **the former Dauby's Sports Center "just across the street"** fell through — *"the Dauby's landlord
+  was threatened with a lawsuit by Bricks & Minifigs (BAM) earlier today"* (*"Because the landlord was
+  threatened, he will not lease to us"*) — so the store instead announced the pop-up at **1506 W.
+  41st St.** This **explains the pop-up-address change** PR #160 had flagged as an unreconciled
+  nuance (PR #160 had recorded the planned relocation as **2720 W. 41st St.** per SiouxFalls.Business,
+  vs. the **1506 W. 41st St.** pop-up it actually opened at).
+  - ⚠ **Precision note:** the Argus Leader does **not** print the "2720" number — it lists the Dakota
+    Bricks store as **2804 W. 41st St.** and names Dauby's only as "the former Dauby's Sports Center
+    just across the street." The **2720** figure remains **SiouxFalls.Business's** (PR #156); do not
+    attribute it to the Argus Leader.
+- Also: the Dakota Bricks **lease runs until Feb. 28** (Dean), and the piece carries **BAM's** verbatim
+  on-record line (*"operated as a Bricks & Minifigs franchise under an agreement that has expired"* /
+  *"not able to address specific claims"* / *"an active legal dispute"*) — matching the two-outlet
+  version already recorded in PR #156.
+- ⚠ The **landlord-threat / "plan fell through"** is **Dean's account, single-sourced to the Argus
+  Leader (ALLEGATION)** — the other two outlets frame the ~$1.7M threat as aimed at Dakota Bricks
+  itself, not the Dauby's landlord, and neither mentions Dauby's. BAM's "expired / enforcing the
+  terms" stance is its own contention. Both unadjudicated.
+
+### Two-agent independent verification (required by CLAUDE.md)
+
+- **Agent A (author)** drafted the catalog row from the Argus Leader piece (read via its **AOL / USA
+  Today Network republish** — argusleader.com is domain-blocked in this environment) + WebSearch, and
+  anchored the docket posture against **PacerMonitor** (case 65408971, latest entry **#69, Dec 23**).
+- **Agent B (independent verifier subagent)**, given **only** the claims-as-written and the bare
+  citation URLs (not A's notes), re-opened the sources and independently **CONFIRMED**: the article's
+  title/byline/Dec-22 date; the verbatim *"the Dauby's landlord was threatened with a lawsuit by
+  Bricks & Minifigs (BAM) earlier today"* and *"Because the landlord was threatened, he will not lease
+  to us"*; the pop-up at **1506 W. 41st St.**; the **Feb. 28** lease; **BAM's** verbatim statement; and
+  that the Argus Leader (Vanessa Carlson Bender) is a **third** newsroom distinct from Jodi Schwan
+  (SiouxFalls.Business) and Fiona Sullivan (Dakota News Now).
+- **Agent B's two corrections, adopted here:** (1) the **"2720 W. 41st St."** address is **not** in the
+  Argus Leader piece (it uses 2804 for the store; "just across the street" for Dauby's) — so 2720 is
+  not attributed to it; (2) the **Dauby's-landlord-threat is single-sourced** to the Argus Leader
+  (Dean's account) — the other two outlets don't carry it → kept **ALLEGATION / Reported ⚠**, not
+  raised.
+- **PII check: PASS** (both agents) — only public roles: owner **Jenn Dean** and an unnamed BAM
+  spokesperson; only business addresses (1506 / 2804 W. 41st St.). No home address, personal phone,
+  DOB, or family detail.
+
+### Leads checked — deliberately NOT added (already in open PRs / out of scope / too thin)
+
+- **Federal docket** *BAM Franchising v. Schneider*, No. 2:26-cv-00593 (PacerMonitor 65408971):
+  latest entry **#69 (Dec 23, 2026)**; **nothing dated Dec 24–27**. The **Dec 23 civil-contempt motion
+  (ECF #65)** is **filed and pending** — **no ruling, no OSC, no hearing set** (both agents); the
+  leave-to-seal (#66) is referred to Mag. J. Romero, pending. (ECF #64/#65 are in open PR #158.)
+- **Doe suit** *BAM Franchising v. Does 1 to 10*, No. 2:26-cv-00895 (Justia 167256 / CourtListener
+  74856038): latest independently confirmable entry is the **Oct 23 opposition (#31)**; the stay was
+  extended to ~**Jan 14, 2027** (open PR #152). **No Dec 24–27 activity** surfaced.
+- **Dec 26 "The BAM Map" item** (thebammap.com/updates/20261226/1 — *"'There is no court order
+  needed,' BAM's marketing director wrote"*): a **Dec 26** entry analyzing a **Facebook reply** by BAM
+  marketing director **Katelyn Fagan** (no court order needed / BAM on the lease / the owner broke a
+  non-compete BAM's own South Dakota addendum calls *"may be unenforceable"*). **Deliberately NOT
+  elevated** — it is **single-sourced to the defense-aligned The BAM Map** (itself the target of BAM's
+  Doe suit), rests on a **Facebook reply the tracker itself says "is not a company statement,"** and is
+  largely legal argument, not a new adjudicated or multi-sourced event. Logged here as a lead only.
+- **Dec 24 PII/redaction analysis** → open PR #159. **Dec 23 reopening / Dakota News Now 2nd
+  newsroom** → open PR #160. **Dec 22 lockout** → open PR #156. **Dec 23 criminal status hearing /
+  Jan 28, 2027 reset** → open PR #157.
+- **Mainstream outlets:** no new case coverage dated **Dec 24–27, 2026** (both agents; newest is the
+  Dec 22–23 Dakota Bricks cluster).
+- **Reddit (r/RecklessBen):** **unreachable** — both `old.reddit.com` and `www.reddit.com` JSON
+  endpoints refused (no browser in this environment); `site:reddit.com` WebSearch surfaced nothing new.
+
+⚠ **Consolidation note:** the Argus Leader (third newsroom) + the **Dauby's-landlord-threat /
+plan-fell-through** wrinkle should be folded into the **Dec 22 (PR #156)** and **Dec 23 (PR #160)**
+Dakota Bricks timeline rows at the next consolidation — resolving PR #160's flagged **2720-vs-1506**
+address nuance (the pop-up is at 1506 because the across-the-street Dauby's plan fell through).
+
+⚠ **Process note (not a content finding):** the backlog of open/unmerged watcher PRs now runs
+**#124–#160**; `main` is still ~Oct 2026. A consolidation/merge pass (as at `11104e6` / `9621c04`
+for #112–#122) is well overdue.
+
+### Validation
+
+- `cd web && node scripts/derive-data.mjs` → parses clean (only `media/news-articles.md` +
+  `media/community-sources.md` changed; no timeline/relationships edits). The `parties.md` /
+  `relationships.md` node-drift warnings are pre-existing and untouched.
+
+### Translations
+
+⚠ **Translations need a follow-up pass** — `web/scripts/translate.mjs` was **not** run (no
+`ANTHROPIC_API_KEY` / local model in this environment). Missing/stale translations fall back to
+English at render time, so the build is unaffected.
