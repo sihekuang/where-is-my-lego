@@ -257,7 +257,12 @@ update*](#2026-10-17-update--news-watcher-pass)), first carried by an independen
 ~Oct 21 ([*2026-10-22 update*](#2026-10-22-update--news-watcher-pass)). ⚠ Like the #103–#111 stack,
 these passes ran largely at **WebSearch-snippet level** (egress-blocked direct fetch); this
 consolidation added **no claim and raised no status** — see [*2026-10-24 update — watcher PR
-consolidation pass*](#2026-10-24-update--watcher-pr-consolidation-pass) at the very end.
+consolidation pass*](#2026-10-24-update--watcher-pr-consolidation-pass) at the very end;
+**news watcher pass 2027-01-02** — one new item in the **Dec 30, 2026 – Jan 2, 2027** window: The BAM
+Map's feature documentary *"Brick by Brick 2026"* (YouTube, uploaded ~Jan 1–2, 2027), existence /
+title / uploader / date **CONFIRMED (first-party YouTube)** but a **partisan, defense-aligned
+compilation** whose contents are **Reported ⚠ and not adopted** — a link-only catalog item, **not** a
+`timeline.md` row (see [*2027-01-02 update*](#2027-01-02-update--news-watcher-pass) at the very end).
 
 > ⚠ **Bias & provenance.** The material gathered so far comes largely from **r/RecklessBen**, a
 > **defense-aligned** (pro-Schneider / pro-Mansell) community, and most of the hosts below are
@@ -3102,3 +3107,54 @@ labeled *Reported* (one independent outlet + plaintiffs' release) while the Dec 
 cites KSL + the American Fork Citizen covering that same suit — a future pass with direct reads
 should test whether the suit's filing now clears the two-outlet bar (and the case number on PACER)
 before raising it.
+
+## 2027-01-02 update — news watcher pass
+
+A targeted pass for developments **newer than the archive's frontier**. The merged `main` archive
+reaches **~Oct 2026**; a large stack of still-open watcher PRs (**#124–#164**) carries the unmerged
+frontier to **Dec 29, 2026** (PR #163/#164 — two Reckless Ben videos that day; PR #162 — the Dec 28
+federal ECF #70 sealing order). This pass looked only for developments **after Dec 29, 2026 and not
+already in `main` or an open PR**, and found **one** that qualified — a new, first-party-verifiable
+**feature-length documentary** uploaded to YouTube on **~Jan 1–2, 2027** by the community tracker
+**The BAM Map**. It lands here as a **link-only catalog item** — existence / title / uploader / date
+**CONFIRMED (first-party YouTube)**, **contents Reported ⚠ and NOT adopted** — and is **not** promoted
+to a `timeline.md` row (a compilation of already-recorded material by a partisan, defense-aligned
+source is **not** a new adjudicated event).
+
+**Access note.** Reddit (`reddit.com` / `old.reddit.com` / `.json`) was **unreachable** this pass (no
+browser; the JSON endpoints returned block pages). YouTube 403'd WebFetch but answered `curl` with a
+desktop user-agent (the **oembed** endpoint + channel **Atom RSS**); thebammap.com answered `curl -L`;
+and the two federal dockets were read via **CourtListener** (HTTP 200 to a Chrome-UA `curl`).
+
+### The one new item — The BAM Map's feature documentary "Brick by Brick 2026"
+
+| Item | URL | Note |
+|---|---|---|
+| **The BAM Map — "Brick by Brick 2026 \| the Bricks & Minifigs Story in Their Own Words" (feature documentary; uploaded ~Jan 1–2, 2027)** | https://www.youtube.com/watch?v=-xgkOj-gWIE · (write-up) https://www.thebammap.com/updates/20270101/1/ | **Existence / title / uploader / date CONFIRMED (first-party YouTube); contents Reported ⚠ and NOT adopted.** A **narrator-less, ~1 h 49 m** compilation film assembled by **The BAM Map** — the **partisan, defense-aligned** community tracker BAM is itself suing to unmask in *BAM v. Does 1–10*, No. 2:26-cv-00895 (see the Sep 25, 2026 material above). Per its own write-up the film is "cut from" recordings and court papers it names on screen ("everyone was recorded by someone else"). **First-party metadata (independent of the thebammap.com write-up):** the YouTube **oembed** returns the exact title and `"author_name":"The BAM Map"` (`@thebammap`); the channel's **Atom RSS** (`channel_id=UC-r2XVSf0ycOtUCQWtuyHHg`) carries `<yt:videoId>-xgkOj-gWIE</yt:videoId>` with `<published>2027-01-02T05:14:04+00:00</published>` (≈ late **Jan 1, 2027** US-local; The BAM Map dates its own write-up — its "Update 300" — **Jan 1, 2027**). The film is on the **"The BAM Map" channel**, a **separate** channel from Reckless Ben's (`UC_UE7maDDe8OqqC8-TtXaKg` / `UClOYyKWuaGt974QX3T--wlg`) — video `-xgkOj-gWIE` is **absent** from both Reckless-Ben feeds. ⚠ **Single-origin / partisan production** — the defense-aligned tracker's own film; **no independent or mainstream outlet** (KSL, ABC4, SLTrib, Deseret News, Dexerto, Techdirt, Kotaku, Brick Fanatics) reports it — treat like `bamsucks.com`: **a lead, not authority**. ⚠ The runtime (~1 h 49 m) and the film's framing/contents are **The BAM Map's**, **not** adopted here; per its own note **most of the cases the film follows were undecided as of Dec 31, 2026** (BAM v. Reckless Ben; BAM v. Does 1–10; the Gormans v. BAM; the four-plaintiffs v. American Fork; and *State v. Schneider*). ⚠ **Do not confuse** with a *different*, plainly-titled "Brick by Brick" video (`tldAWAa9xzI`) on Reckless Ben's `@BenSchneider-b6v` channel — a distinct ID, not this documentary. **Media cataloged by link, not re-hosted.** |
+
+### Checked, nothing new to add
+- **Federal civil case** *BAM Franchising, Inc. v. Schneider*, No. **2:26-cv-00593** (D. Utah; CourtListener 73542292): "Date of Last Known Filing: **Dec. 28, 2026**" (ECF #70, the McNeff-declaration sealing order already in open **PR #162**). **No entry after Dec 28**; the **Dec 22–23 civil-contempt motion (ECF #65)** remains **PENDING** — no contempt finding, no order-to-show-cause, no hearing set. The next deadline on record is the anti-SLAPP briefing, **~Jan 15, 2027** (open PR #153). Nothing dated Dec 30 – Jan 2.
+- **Federal "John Doe" unmasking suit** *BAM v. Does 1 to 10*, No. **2:26-cv-00895** (D. Utah; CourtListener 74856038): "Date of Last Known Filing: **Dec. 17, 2026**" — no Dec 18 – Jan 2 activity (the subpoena stay was extended to ~Jan 14, 2027, open PR #152).
+- **Criminal case** *State v. Schneider* (American Fork, Utah 4th Dist., case 261401094): in-person **preliminary hearing set for Jan 28, 2027** (open PR #157) — nothing due before then; the Provo case was dismissed ~Sep 14.
+- **Reckless Ben videos:** the main `@RecklessBen` channel's newest upload is still **Dec 29, 2026** ("I Can't Believe They Submitted This to a Judge", already open **PR #164**); the `@BenSchneider-b6v` channel's newest is **Dec 29** ("Bricks & Minifigs Kicks Her Out of Her Own Store", open **PR #163**). **No new Reckless Ben upload Dec 30 – Jan 2** (confirmed via both channels' Atom RSS).
+- **The BAM Map's other new entries (Dec 30 – Dec 31):** all are the tracker's **own partisan editorial analysis** — store-count discrepancies vs. its reading of BAM's disclosure document (BAM's "proudly surpassed 300 stores" claim), a franchise-form stock-buyback clause, a filing-date-discrepancy note, and a "Ten questions for BAM" piece. **Single-partisan-source commentary, not new verifiable events** — not elevated (the same treatment the archive gives all BAM Map editorials: a lead, not authority).
+- **Mainstream outlets:** no new case coverage dated Dec 30, 2026 – Jan 2, 2027 (extended WebSearch; newest indexed is the Dec 22–23 Dakota Bricks cluster, already in open PRs #156/#160/#161).
+- **Reddit (r/RecklessBen):** unreachable this pass (egress-blocked `reddit.com` / `old.reddit.com` / `.json`; no browser in this environment).
+
+> **Verification (two-agent rule).** **Agent A (author)** pulled the YouTube **oembed** and the
+> **@thebammap** channel **Atom RSS** directly (Chrome-UA `curl`; YouTube 403s WebFetch), confirmed the
+> video sits on a **separate** channel from Reckless Ben's, and read The BAM Map write-up via `curl -L`.
+> **Agent B (independent verifier subagent)**, given **only** the claims-as-written and the bare
+> citation URLs (not A's notes), re-fetched the oembed, the BAM Map channel RSS, the @thebammap channel
+> page, the thebammap.com write-up, and **both** Reckless Ben channel feeds itself, and reported **all
+> six claims CONFIRMED** from the primary bytes: the exact title; `author_name "The BAM Map"` / handle
+> `@thebammap`; the channel id `UC-r2XVSf0ycOtUCQWtuyHHg`; the entry `<published>2027-01-02T05:14:04+00:00</published>`;
+> the write-up's "Update 300 · January 1, 2027" dateline + "an hour and 49 minutes" / "no narrator" /
+> "cut from" recordings-and-papers description; and that `-xgkOj-gWIE` is **absent** from both
+> Reckless-Ben feeds (grep count 0). B independently ran three WebSearches and found **no mainstream or
+> independent outlet** covers the film. B also flagged the distinct `tldAWAa9xzI` "Brick by Brick"
+> video on the b6v channel (noted inline above). **Calibration:** the **metadata facts** (existence,
+> title, uploader, date) are **CONFIRMED (first-party)**; the film's **contents/framing are The BAM
+> Map's partisan production**, **Reported ⚠** and **not adopted**; **no** `timeline.md` row. **PII
+> check: PASS** (both agents) — the film's on-screen participants appear only in their public roles; the
+> film's contents were **not** opened or characterized, and no personal data is reproduced here.
